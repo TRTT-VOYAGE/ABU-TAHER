@@ -4,6 +4,11 @@
 # Abu Taher
 ### Founder of TRTT Voyage · Independent Builder
 
+**RISE FROM ASHES**
+
+**Automated GitOps & AI-Driven Workflows**  
+**Headless AI-Powered Content Pipeline**
+
 **TRTT Voyage — From Vision to Global Brand!**  
 **Explore Beyond. Discover Everything.**
 
@@ -44,7 +49,9 @@ Take what helps you, learn from it, and build something of your own. The goal is
 
 ## About
 
-I am **Engr. Abu Taher**, founder of **TRTT Voyage** and an independent builder based in Italy. I work on practical digital projects across travel, publishing, AI-assisted development, and mobile-friendly software.
+I am **Engr. Abu Taher**, founder of **TRTT Voyage** and an independent builder based in **Sanluri, Italy**. My educational background includes **Chittagong Polytechnic (C.P.I.), Bangladesh**. I work on practical digital projects across travel, publishing, AI-assisted development, and mobile-friendly software.
+
+My current technical focus is developing **automated GitOps and AI-driven workflows**, together with a **headless, AI-powered content pipeline** for structured content operations.
 
 **Working principles:** Truth before claims · Security before automation · Quality before speed.
 
