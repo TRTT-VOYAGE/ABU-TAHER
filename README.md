@@ -225,3 +225,13 @@ Travel information, prices, laws and provider terms can change. Verify important
 <sub>Profile maintained by Engr. Abu Taher · Project code: DR-TRTT-OPS-001 · <a href="https://trttvoyage.com">Official website</a></sub>
 
 </div>
+
+
+## Security & Open-Source Governance
+
+- [Security Policy](SECURITY.md) — responsible private vulnerability reporting and secret handling.
+- [Contributing Guide](CONTRIBUTING.md) — focused branches, pull requests and verification expectations.
+- [Code of Conduct](CODE_OF_CONDUCT.md) — respectful community standards.
+- [Support Guide](SUPPORT.md) — help and issue-routing guidance.
+
+These documents define project policy. They do not prove that GitHub branch protection, secret scanning, push protection, Dependabot alerts, or private vulnerability reporting are enabled; check repository Settings for actual platform status.
