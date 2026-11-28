@@ -6,8 +6,7 @@
 
 **RISE FROM ASHES**
 
-**Automated GitOps & AI-Driven Workflows**  
-**Headless AI-Powered Content Pipeline**
+**Diamond Raja · Learning Architect · Digital Product Builder**
 
 **TRTT Voyage — From Vision to Global Brand!**  
 **Explore Beyond. Discover Everything.**
@@ -16,20 +15,22 @@
   <a href="https://trttvoyage.com"><strong>TRTT VOYAGE</strong></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/TRTT-VOYAGE">GITHUB ORGANIZATION</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/TRTT-VOYAGE/diamond-raja-diamond-king-learning-journey">LEARNING JOURNEY</a>
 </p>
 
 <table>
   <tr>
     <td align="center" width="50%">
       <a href="https://chatgpt.com/">
-        <strong>🤖 CHATGPT · DIAMOND KING</strong><br>
-        AI collaboration and development workspace
+        <strong>🤖 DIAMOND KING · AI COLLABORATION</strong><br>
+        Learning, research, planning and building
       </a>
     </td>
     <td align="center" width="50%">
       <a href="https://github.com/TRTT-VOYAGE/trtt-muse-gift">
-        <strong>💎 MUSE</strong><br>
-        TRTT Muse creative project
+        <strong>💎 MUSE · CREATIVE PROJECT</strong><br>
+        A separate TRTT creative project
       </a>
     </td>
   </tr>
@@ -37,23 +38,111 @@
 
 **ONE TEAM. ONE VISION. ONE JOURNEY.**
 
-### Learn → Imagine → Build → Share
+### LEARN → IMAGINE → BUILD → SHARE
 
-*Learn openly. Imagine better possibilities. Build practical tools. Share what others can use.*
-
-Take what helps you, learn from it, and build something of your own. The goal is not just to use technology — it is to understand it and create useful things with it.
+*My profile is a gateway to my learning, original ideas, experiments and projects — not just a list of repositories.*
 
 </div>
 
 ---
 
-## About
+## Welcome to My Digital Universe
 
-I am **Engr. Abu Taher**, founder of **TRTT Voyage** and an independent builder based in **Sanluri, Italy**. My educational background includes **Chittagong Polytechnic (C.P.I.), Bangladesh**. I work on practical digital projects across travel, publishing, AI-assisted development, and mobile-friendly software.
+I am **Engr. Abu Taher**, founder of **TRTT Voyage**, an independent builder based in **Sanluri, Italy**. My educational background includes **Chittagong Polytechnic (C.P.I.), Bangladesh**.
 
-My current technical focus is developing **automated GitOps and AI-driven workflows**, together with a **headless, AI-powered content pipeline** for structured content operations.
+I am building a connected world where learning becomes practical knowledge, ideas become experiments, and validated experiments can grow into useful digital products.
 
-**Working principles:** Truth before claims · Security before automation · Quality before speed.
+My current focus includes **automated GitOps and AI-driven workflows**, a **headless AI-powered content pipeline**, visual learning experiences and mobile-friendly SaaS concepts.
+
+## Explore the Three Universes
+
+<table>
+  <tr>
+    <td width="33%" valign="top" align="center">
+      <h3>📚 LEARNING UNIVERSE</h3>
+      <strong>Learn · Explore · Improve</strong>
+      <p>Lessons, practical exercises, project journeys, discoveries and documented progress.</p>
+      <a href="https://trtt-voyage.github.io/trttvoyage-ashes-fall-king/index.html">OPEN LEARNING EXPERIENCE</a>
+    </td>
+    <td width="33%" valign="top" align="center">
+      <h3>💡 IDEA UNIVERSE</h3>
+      <strong>Imagine · Connect · Experiment</strong>
+      <p>My original ideas, hypotheses, concept maps, prototypes and lessons from experiments.</p>
+      <a href="https://github.com/TRTT-VOYAGE/diamond-raja-diamond-king-learning-journey">EXPLORE THE JOURNEY REPOSITORY</a>
+    </td>
+    <td width="33%" valign="top" align="center">
+      <h3>🚀 SaaS UNIVERSE</h3>
+      <strong>Design · Build · Validate</strong>
+      <p>Project workspaces, knowledge systems, AI-assisted workflows and future product concepts.</p>
+      <a href="https://github.com/TRTT-VOYAGE">EXPLORE TRTT PROJECTS</a>
+    </td>
+  </tr>
+</table>
+
+### How the universes connect
+
+```mermaid
+flowchart TD
+    L["📚 Learning Universe"] --> K["Knowledge & Evidence"]
+    I["💡 Idea Universe"] --> K
+    K --> P["🧪 Experiments & Prototypes"]
+    P --> S["🚀 SaaS Universe"]
+    S --> R["📈 Review, Improve & Share"]
+    R --> L
+    R --> I
+```
+
+This is the intended product model and learning loop, not a claim that every connected SaaS feature is already implemented.
+
+## Diamond King Master Franchise Vision
+
+The long-term ambition is to develop **Diamond King Master Franchise** into a reusable digital platform concept: a connected learning, idea and SaaS environment that may eventually support independently managed, branded workspaces for approved partners.
+
+The vision includes:
+
+- **Personal Universe:** private learning, ideas, projects and decisions.
+- **Visual Knowledge Space:** timelines, idea maps, learning paths and project galleries.
+- **AI Collaboration:** user-directed research, drafting, analysis and prototyping, with human review.
+- **Team Workspaces:** invitations, scoped roles and shared projects.
+- **Partner / Franchise Layer:** a future capability subject to legal, commercial, privacy and security validation.
+
+**Current stage:** architecture and concept development. The backend, authentication, multi-tenant runtime, billing and franchise operations are not yet represented as live services.
+
+Architecture proposal: [Master Franchise SaaS Architecture — PR for review](https://github.com/TRTT-VOYAGE/diamond-raja-diamond-king-learning-journey/pull/19).
+
+## Featured Projects
+
+| Project | Purpose |
+|---|---|
+| [Diamond Raja & Diamond King Learning Journey](https://github.com/TRTT-VOYAGE/diamond-raja-diamond-king-learning-journey) · [Live experience](https://trtt-voyage.github.io/trttvoyage-ashes-fall-king/index.html) | Public learning journey and three-universe foundation |
+| [Diamond King Command Center](https://github.com/TRTT-VOYAGE/trttvoyage-diamond-king-chatgpt-6) | Project memory, operating guides and command-center documentation |
+| [TRTT Voyage Website & News Bot](https://github.com/TRTT-VOYAGE/Cocvghuj-trtt-news-bot) | Website source, web assets and publishing tools |
+| [TRTT Rise From Ashes Studio](https://github.com/TRTT-VOYAGE/trtt-rise-from-ashes-studio) | Mobile-first writing and content workflow project |
+| [TRTT Muse Gift](https://github.com/TRTT-VOYAGE/trtt-muse-gift) | Separate creative project |
+| [TRTT Muse Diary](https://github.com/TRTT-VOYAGE/trttvoyage--muse-diary) | Separate creative and diary project |
+| [TRTT Voyage Affiliate Compass](https://github.com/TRTT-VOYAGE/trtt-voyage-affiliate-compass) | Affiliate research and workflow project |
+| [TRTT AI](https://github.com/TRTT-VOYAGE/trtt-ai) | AI-focused project space |
+| [TRTT Ashes Fall King](https://github.com/TRTT-VOYAGE/trttvoyage-ashes-fall-king) | Creative software project |
+
+Browse the [complete public TRTT Voyage organization repositories](https://github.com/orgs/TRTT-VOYAGE/repositories). Independent forks and learning repositories are not presented as original TRTT products; upstream ownership and licenses remain respected.
+
+## My Build Philosophy
+
+1. **Learn:** study, ask questions, test assumptions and respect original creators.
+2. **Imagine:** identify real problems and turn ideas into clear concepts.
+3. **Build:** create useful, accessible and mobile-friendly tools.
+4. **Validate:** test functionality, document limitations and correct mistakes.
+5. **Share:** publish useful knowledge so others can learn and build independently.
+
+**Working principles:** Truth before claims · Security before automation · Quality before speed · Evidence before release.
+
+## What I Work On
+
+- **Travel and useful information:** practical destination resources and transparent travel guidance.
+- **Publishing systems:** source-backed editorial workflows and controlled content preparation.
+- **AI and software:** documented experiments, AI-assisted development and practical applications.
+- **SaaS and web tools:** mobile-first products designed around real user problems.
+- **Learning and open source:** study, experimentation and contributions that respect upstream authors and licenses.
 
 ## Connect
 
@@ -69,61 +158,25 @@ My current technical focus is developing **automated GitOps and AI-driven workfl
 | AI collaboration | [ChatGPT](https://chatgpt.com/) |
 | Muse project | [TRTT Muse Gift repository](https://github.com/TRTT-VOYAGE/trtt-muse-gift) |
 
-*This directory includes the public links already recorded in the project profile. Additional social accounts will be added only after their exact public URLs are verified.*
-
-## Featured TRTT Projects
-
-| Project | What it is |
-|---|---|
-| [TRTT Voyage Website & News Bot](https://github.com/TRTT-VOYAGE/Cocvghuj-trtt-news-bot) | Main website source, web assets, and publishing tools |
-| [Diamond King Command Center](https://github.com/TRTT-VOYAGE/trttvoyage-diamond-king-chatgpt-6) | Project memory, operating guides, and command-center documentation |
-| [TRTT Rise From Ashes Studio](https://github.com/TRTT-VOYAGE/trtt-rise-from-ashes-studio) | Mobile-first writing and content workflow project |
-| [TRTT Muse Gift](https://github.com/TRTT-VOYAGE/trtt-muse-gift) | Separate creative project |
-| [TRTT Muse Diary](https://github.com/TRTT-VOYAGE/trttvoyage--muse-diary) | Separate creative and diary project |
-| [TRTT Voyage Affiliate Compass](https://github.com/TRTT-VOYAGE/trtt-voyage-affiliate-compass) | Affiliate research and workflow project |
-| [TRTT AI](https://github.com/TRTT-VOYAGE/trtt-ai) | AI-focused project space |
-| [TRTT Ashes Fall King](https://github.com/TRTT-VOYAGE/trttvoyage-ashes-fall-king) | Creative software project |
-| [Diamond Raja & Diamond King Learning Journey](https://github.com/TRTT-VOYAGE/diamond-raja-diamond-king-learning-journey) · [Open live experience](https://trtt-voyage.github.io/trttvoyage-ashes-fall-king/index.html) | Public learning journey for everyone: Learn → Imagine → Build → Share, with practical exercises and project resources |
-
-**Browse the complete public organization repository list:** [TRTT-VOYAGE repositories](https://github.com/orgs/TRTT-VOYAGE/repositories). The organization also contains learning resources and independent open-source projects; those are not represented as original TRTT products. Private repositories are intentionally not listed here.
-
-## Build Philosophy
-
-My approach is simple:
-
-1. **Learn** — explore, ask questions, study documentation, and respect the people who created the tools and projects we learn from.
-2. **Imagine** — turn real problems and useful ideas into clear, achievable plans.
-3. **Build** — create practical, accessible, mobile-friendly websites, tools, and software.
-4. **Share** — document what works, publish useful resources, and help others learn and build independently.
-
-I believe useful knowledge should be shared generously. I prefer free and open resources whenever practical, while respecting software licenses, attribution, privacy, and the real limits of free services.
-
-## What I Build
-
-- **Travel and useful information:** practical destination resources and transparent travel guidance.
-- **Publishing systems:** source-backed editorial workflows and controlled content preparation.
-- **AI and software:** documented experiments, AI-assisted development, and practical applications.
-- **SaaS and web tools:** mobile-first products designed around real user problems.
-- **Learning and open source:** study, experimentation, and contributions that respect upstream authors and licenses.
-
-## How Projects Are Managed
+## Project Governance & Transparency
 
 - **GitHub-first:** changes are developed on feature branches and reviewed through pull requests.
-- **Evidence-based:** features are not called complete until they are tested.
-- **Free-tier aware:** prefer free tools where practical; free tiers may have limits and are not guaranteed to be unlimited.
-- **Human approval:** production deployments and sensitive account/security changes require owner approval.
-- **Privacy:** credentials, private contact details, and recovery information are not published in this profile.
+- **Evidence-based:** features are not called complete until verified.
+- **Free-first:** prefer free and open resources where practical; free tiers have limits and may change.
+- **Human ownership:** product decisions, legal commitments and production approvals remain with the human owner.
+- **Privacy:** credentials, private contact details and recovery information are never published here.
+- **AI transparency:** AI may assist with research, writing, coding and review; it does not replace human judgment.
 
-## Transparency
-
-TRTT projects may use AI tools for research, drafting, coding, translation, and review. AI assistance does not replace human judgment or professional advice. Important claims should be supported by evidence.
-
-Travel information, availability, prices, laws, and provider terms can change. Verify important details with the relevant official provider before making decisions.
-
-Some content may contain affiliate links. Where applicable, the relationship will be disclosed near the relevant content. An affiliate link does not guarantee a lower price or a particular outcome.
-
-Some repositories in the TRTT Voyage organization are forks of independent open-source projects. Their upstream maintainers, licenses, trademarks, and contribution rules remain respected. A fork does not imply ownership, endorsement, or affiliation with its upstream project.
+Travel information, prices, laws and provider terms can change. Verify important details with the relevant official provider. Affiliate relationships, where applicable, should be disclosed near the relevant content.
 
 ---
 
-<sub>Profile maintained by Engr. Abu Taher · TRTT Voyage · <a href="https://trttvoyage.com">Official website</a> · Project code: DR-TRTT-OPS-001</sub>
+<div align="center">
+
+**TRTT VOYAGE — FROM VISION TO GLOBAL BRAND**
+
+**EXPLORE BEYOND. DISCOVER EVERYTHING.**
+
+<sub>Profile maintained by Engr. Abu Taher · Project code: DR-TRTT-OPS-001 · <a href="https://trttvoyage.com">Official website</a></sub>
+
+</div>
