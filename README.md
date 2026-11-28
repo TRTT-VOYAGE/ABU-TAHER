@@ -1,3 +1,4 @@
+<!-- TRTT PROFILE HUB | DR-TRTT-OPS-001 -->
 <div align="center">
 
 # Abu Taher
@@ -6,13 +7,32 @@
 **TRTT Voyage — From Vision to Global Brand!**  
 **Explore Beyond. Discover Everything.**
 
-[![Official Website](https://img.shields.io/badge/Official%20Website-trttvoyage.com-E98BAF?style=for-the-badge)](https://www.trttvoyage.com)
-[![Personal GitHub](https://img.shields.io/badge/GitHub-Cocvghuj-11152D?style=for-the-badge&logo=github)](https://github.com/Cocvghuj)
-[![TRTT Voyage Organization](https://img.shields.io/badge/Organization-Trttvoyage-B77991?style=for-the-badge&logo=github)](https://github.com/Trttvoyage)
+<p>
+  <a href="https://trttvoyage.com"><strong>TRTT VOYAGE</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/TRTT-VOYAGE">GITHUB ORGANIZATION</a>
+</p>
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://chatgpt.com/">
+        <strong>🤖 CHATGPT · DIAMOND KING</strong><br>
+        AI collaboration and development workspace
+      </a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/TRTT-VOYAGE/trtt-muse-gift">
+        <strong>💎 MUSE</strong><br>
+        TRTT Muse creative project
+      </a>
+    </td>
+  </tr>
+</table>
 
 **ONE TEAM. ONE VISION. ONE JOURNEY.**
 
-*I build for my family.*
+*I build practical digital products for people, learning, and a global audience.*
 
 </div>
 
@@ -20,55 +40,60 @@
 
 ## About
 
-I am **Engr. Abu Taher**, founder of **TRTT Voyage** and an independent builder based in Italy. I work on practical digital projects for a global audience, including travel information, verified publishing workflows, AI-assisted development, mobile-friendly web tools, and carefully scoped software experiments.
+I am **Engr. Abu Taher**, founder of **TRTT Voyage** and an independent builder based in Italy. I work on practical digital projects across travel, publishing, AI-assisted development, and mobile-friendly software.
 
-**Working principles:** Truth before claims. Security before automation. Quality before speed.
+**Working principles:** Truth before claims · Security before automation · Quality before speed.
 
-## Official TRTT Voyage Links
+## Connect
 
-| Destination | Official link |
+| Platform | Official destination |
 |---|---|
-| Website | [www.trttvoyage.com](https://www.trttvoyage.com) |
-| Personal GitHub | [github.com/Cocvghuj](https://github.com/Cocvghuj) |
-| TRTT Voyage GitHub organization | [github.com/Trttvoyage](https://github.com/Trttvoyage) |
+| TRTT Voyage website | [trttvoyage.com](https://trttvoyage.com) |
+| GitHub organization | [TRTT-VOYAGE](https://github.com/TRTT-VOYAGE) |
 | WhatsApp Channel | [Open channel](https://whatsapp.com/channel/0029Vb8co9VDeONEz0B5e51M) |
-| Telegram Channel | [Open channel](https://t.me/trttnews24bd) |
+| Telegram Channel | [TRTT News 24 BD](https://t.me/trttnews24bd) |
 | Facebook | [Public profile](https://www.facebook.com/profile.php?id=61595319351601) |
 | CodePen | [Abu Taher on CodePen](https://codepen.io/Abu-Taher-the-styleful) |
 | Support | [Buy Me a Coffee](https://buymeacoffee.com/engrtaher20) |
+| AI collaboration | [ChatGPT](https://chatgpt.com/) |
+| Muse project | [TRTT Muse Gift repository](https://github.com/TRTT-VOYAGE/trtt-muse-gift) |
 
-These are the public URLs supplied by the account owner or confirmed as repository destinations. Third-party account names, descriptions, and availability can change independently of this README.
+*This directory includes the public links already recorded in the project profile. Additional social accounts will be added only after their exact public URLs are verified.*
+
+## Featured TRTT Projects
+
+| Project | What it is |
+|---|---|
+| [TRTT Voyage Website & News Bot](https://github.com/TRTT-VOYAGE/Cocvghuj-trtt-news-bot) | Main website source, web assets, and publishing tools |
+| [Diamond King Command Center](https://github.com/TRTT-VOYAGE/trttvoyage-diamond-king-chatgpt-6) | Project memory, operating guides, and command-center documentation |
+| [TRTT Rise From Ashes Studio](https://github.com/TRTT-VOYAGE/trtt-rise-from-ashes-studio) | Mobile-first writing and content workflow project |
+| [TRTT Muse Gift](https://github.com/TRTT-VOYAGE/trtt-muse-gift) | Separate creative project |
+| [TRTT Muse Diary](https://github.com/TRTT-VOYAGE/trttvoyage--muse-diary) | Separate creative and diary project |
+| [TRTT Voyage Affiliate Compass](https://github.com/TRTT-VOYAGE/trtt-voyage-affiliate-compass) | Affiliate research and workflow project |
+| [TRTT AI](https://github.com/TRTT-VOYAGE/trtt-ai) | AI-focused project space |
+| [TRTT Ashes Fall King](https://github.com/TRTT-VOYAGE/trttvoyage-ashes-fall-king) | Creative software project |
+
+**Browse the complete public organization repository list:** [TRTT-VOYAGE repositories](https://github.com/orgs/TRTT-VOYAGE/repositories). The organization also contains learning resources and independent open-source projects; those are not represented as original TRTT products. Private repositories are intentionally not listed here.
 
 ## What I Build
 
-- **News & publishing:** English editorial workflows, verified information, and controlled Blogger draft preparation.
-- **Travel:** Destination information, practical travel resources, and transparent partner-link disclosures.
-- **AI & software:** AI-assisted development, documented experiments, and practical software projects.
-- **Web tools:** Mobile-friendly utilities with clear functionality and privacy notes.
-- **Open-source learning:** Exploring and contributing to software while respecting original authors, licenses, and upstream project identity.
+- **Travel and useful information:** practical destination resources and transparent travel guidance.
+- **Publishing systems:** source-backed editorial workflows and controlled content preparation.
+- **AI and software:** documented experiments, AI-assisted development, and practical applications.
+- **SaaS and web tools:** mobile-first products designed around real user problems.
+- **Learning and open source:** study, experimentation, and contributions that respect upstream authors and licenses.
 
-## TRTT Project Directory
+## How Projects Are Managed
 
-| Project | Purpose |
-|---|---|
-| [TRTT Voyage website and app](https://github.com/Cocvghuj/Cocvghuj-trtt-news-bot) | Main website/app source, public web assets, publishing tools, and workflows. |
-| [Diamond King command center](https://github.com/Cocvghuj/trttvoyage-diamond-king-chatgpt-6) | Project memory, operating guides, decision history, and command-center documentation. |
-| [TRTT Rise From Ashes Studio](https://github.com/Cocvghuj/trtt-rise-from-ashes-studio) | Mobile-first writing studio and controlled Blogger-draft workflow. |
-| [TRTT Muse Gift](https://github.com/Cocvghuj/trtt-muse-gift) | Separate creative AI-learning project. |
-| [TRTT Muse Diary](https://github.com/Cocvghuj/trttvoyage--muse-diary) | Separate personal and creative project. |
-| [Diamond King HTML archive](https://github.com/Cocvghuj/Diamond-King-trttmagic.html) | Legacy command-center HTML archive. |
+- **GitHub-first:** changes are developed on feature branches and reviewed through pull requests.
+- **Evidence-based:** features are not called complete until they are tested.
+- **Free-tier aware:** prefer free tools where practical; free tiers may have limits and are not guaranteed to be unlimited.
+- **Human approval:** production deployments and sensitive account/security changes require owner approval.
+- **Privacy:** credentials, private contact details, and recovery information are not published in this profile.
 
-## Development & Transparency
+## Transparency
 
-- **GitHub-first:** Work is proposed through feature branches and pull requests for review.
-- **GitLab backup:** Backup coverage is tracked separately; a repository is not called backed up until its contents and commit are verified.
-- **Free-tier aware:** I prefer free tools and tiers where practical. Provider limits, quotas, and terms can change; “free” does not mean unlimited or guaranteed zero operating cost.
-- **Human approval:** Merges, live publishing, production deployments, and account/security changes remain under owner control.
-- **Privacy:** Private contact details, credentials, and recovery information are not published in this profile.
-
-## AI & Editorial Disclaimer
-
-TRTT Voyage may use AI tools to assist with research, drafting, coding, translation, and review. AI assistance does not replace human judgment or professional advice. Claims and publication status should be supported by evidence.
+TRTT projects may use AI tools for research, drafting, coding, translation, and review. AI assistance does not replace human judgment or professional advice. Important claims should be supported by evidence.
 
 Travel information, availability, prices, laws, and provider terms can change. Verify important details with the relevant official provider before making decisions.
 
@@ -78,4 +103,4 @@ Some repositories in the TRTT Voyage organization are forks of independent open-
 
 ---
 
-<sub>Profile maintained by Engr. Abu Taher · TRTT Voyage · [Official website](https://www.trttvoyage.com)</sub>
+<sub>Profile maintained by Engr. Abu Taher · TRTT Voyage · <a href="https://trttvoyage.com">Official website</a> · Project code: DR-TRTT-OPS-001</sub>
