@@ -144,6 +144,29 @@ Browse the [complete public TRTT Voyage organization repositories](https://githu
 - **SaaS and web tools:** mobile-first products designed around real user problems.
 - **Learning and open source:** study, experimentation and contributions that respect upstream authors and licenses.
 
+
+## Product & SaaS Delivery Capabilities
+
+I organize product work from the first written brief through design, architecture, implementation, verification and an owner-reviewed GitHub release. Product documentation and public-facing technical materials are prepared in **English**.
+
+| Capability | Scope | Typical deliverables |
+|---|---|---|
+| **Product Writing** | Clear, complete English product and technical documentation | Product requirements (PRDs), project briefs, README files, user stories, acceptance criteria, architecture notes, API references, release notes, user guides, FAQs and operating runbooks |
+| **UI/UX** | User-centred flows and interface planning | User journeys, task flows, low-fidelity wireframes, interaction states, responsive layout rules, accessibility considerations and design specifications |
+| **Branding** | Consistent product identity and visual direction | Logo concepts, naming directions, approved colour palettes, typography guidance, icon direction and visual identity specifications |
+| **Development** | Practical implementation and maintenance | Feature code, bug fixes, refactoring, code review, integration work and clear implementation notes |
+| **Database** | Data structure and application architecture planning | Entity models, relational schemas, keys and constraints, indexing strategy, migration plans, access patterns and data lifecycle considerations |
+| **Testing** | Evidence-led quality assurance | Test plans, functional and regression test cases, acceptance checks, bug analysis, reproduction steps and verification reports |
+| **Security** | Privacy-aware and permission-conscious design | Threat models, data-flow reviews, privacy boundaries, role and permission matrices, secret-handling rules and security acceptance criteria |
+| **Business** | Evidence-based SaaS planning | Market and competitor research, pricing benchmarks, packaging options, free-first SaaS models, launch plans and validation milestones |
+| **GitHub** | Traceable repository delivery | Repository inspection, feature branches, commits, pull requests, review notes and delegated merge execution **only after explicit owner approval** |
+
+### Delivery sequence
+
+**Discover → Document → Design → Architect → Develop → Test & Secure → Validate the Business Model → Submit a GitHub PR → Owner Review & Approved Merge**
+
+These are the product-development services and workstreams I plan and coordinate. A capability listing does not mean every item is already implemented in a live product. Each project is reported against its actual files, tests, evidence and release status.
+
 ## Connect
 
 | Platform | Official destination |
