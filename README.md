@@ -83,6 +83,7 @@ My current technical focus is developing **automated GitOps and AI-driven workfl
 | [TRTT Voyage Affiliate Compass](https://github.com/TRTT-VOYAGE/trtt-voyage-affiliate-compass) | Affiliate research and workflow project |
 | [TRTT AI](https://github.com/TRTT-VOYAGE/trtt-ai) | AI-focused project space |
 | [TRTT Ashes Fall King](https://github.com/TRTT-VOYAGE/trttvoyage-ashes-fall-king) | Creative software project |
+| [Diamond Raja & Diamond King Learning Journey](https://github.com/TRTT-VOYAGE/diamond-raja-diamond-king-learning-journey) · [Open live experience](https://trtt-voyage.github.io/trttvoyage-ashes-fall-king/index.html) | Public learning journey for everyone: Learn → Imagine → Build → Share, with practical exercises and project resources |
 
 **Browse the complete public organization repository list:** [TRTT-VOYAGE repositories](https://github.com/orgs/TRTT-VOYAGE/repositories). The organization also contains learning resources and independent open-source projects; those are not represented as original TRTT products. Private repositories are intentionally not listed here.
 
