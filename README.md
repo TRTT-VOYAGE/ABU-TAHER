@@ -32,7 +32,11 @@
 
 **ONE TEAM. ONE VISION. ONE JOURNEY.**
 
-*I build practical digital products for people, learning, and a global audience.*
+### Learn → Imagine → Build → Share
+
+*Learn openly. Imagine better possibilities. Build practical tools. Share what others can use.*
+
+Take what helps you, learn from it, and build something of your own. The goal is not just to use technology — it is to understand it and create useful things with it.
 
 </div>
 
@@ -74,6 +78,17 @@ I am **Engr. Abu Taher**, founder of **TRTT Voyage** and an independent builder 
 | [TRTT Ashes Fall King](https://github.com/TRTT-VOYAGE/trttvoyage-ashes-fall-king) | Creative software project |
 
 **Browse the complete public organization repository list:** [TRTT-VOYAGE repositories](https://github.com/orgs/TRTT-VOYAGE/repositories). The organization also contains learning resources and independent open-source projects; those are not represented as original TRTT products. Private repositories are intentionally not listed here.
+
+## Build Philosophy
+
+My approach is simple:
+
+1. **Learn** — explore, ask questions, study documentation, and respect the people who created the tools and projects we learn from.
+2. **Imagine** — turn real problems and useful ideas into clear, achievable plans.
+3. **Build** — create practical, accessible, mobile-friendly websites, tools, and software.
+4. **Share** — document what works, publish useful resources, and help others learn and build independently.
+
+I believe useful knowledge should be shared generously. I prefer free and open resources whenever practical, while respecting software licenses, attribution, privacy, and the real limits of free services.
 
 ## What I Build
 
