@@ -159,11 +159,11 @@ I organize product work from the first written brief through design, architectur
 | **Testing** | Evidence-led quality assurance | Test plans, functional and regression test cases, acceptance checks, bug analysis, reproduction steps and verification reports |
 | **Security** | Privacy-aware and permission-conscious design | Threat models, data-flow reviews, privacy boundaries, role and permission matrices, secret-handling rules and security acceptance criteria |
 | **Business** | Evidence-based SaaS planning | Market and competitor research, pricing benchmarks, packaging options, free-first SaaS models, launch plans and validation milestones |
-| **GitHub** | Traceable repository delivery | Repository inspection, feature branches, commits, pull requests, review notes and delegated merge execution **only after explicit owner approval** |
+| **GitHub** | Traceable repository delivery | Repository inspection, feature branches, commits, pull requests, review notes and delegated merge of routine low-risk PRs after diff, scope, mergeability and checks are reviewed; protected actions remain owner-approved |
 
 ### Delivery sequence
 
-**Discover → Document → Design → Architect → Develop → Test & Secure → Validate the Business Model → Submit a GitHub PR → Owner Review & Approved Merge**
+**Discover → Document → Design → Architect → Develop → Test & Secure → Validate the Business Model → Submit a GitHub PR → Review → Authorized Merge → Read Back & Report**
 
 These are the product-development services and workstreams I plan and coordinate. A capability listing does not mean every item is already implemented in a live product. Each project is reported against its actual files, tests, evidence and release status.
 
@@ -180,6 +180,28 @@ These are the product-development services and workstreams I plan and coordinate
 | Support | [Buy Me a Coffee](https://buymeacoffee.com/engrtaher20) |
 | AI collaboration | [ChatGPT](https://chatgpt.com/) |
 | Muse project | [TRTT Muse Gift repository](https://github.com/TRTT-VOYAGE/trtt-muse-gift) |
+
+## How I Build: From Idea to Verified Delivery
+
+I use a repeatable product workflow so that a repository is more than a name and a README is more than a promise.
+
+| Stage | Output |
+|---|---|
+| **Discover** | Problem statement, user need and repository context |
+| **Document** | English product brief, requirements, acceptance criteria and decisions |
+| **Design** | User journey, information architecture, wireframe direction and visual specification |
+| **Architect** | Application boundaries, data model, permissions and integration plan |
+| **Develop** | Small, reviewable implementation changes on a feature branch |
+| **Test & secure** | Test cases, bug analysis, privacy review and verification evidence |
+| **Deliver** | Pull request, review notes, safe merge when authorized, and post-merge read-back |
+
+### GitHub delivery and delegated review
+
+Routine, low-risk GitHub PRs may be reviewed and merged under the standing Owner delegation after the changed files, diff, scope, mergeability and available checks are inspected. High-impact or irreversible work remains behind explicit Owner approval. No direct pushes to the default branch, no secret values in commits, and no claim of success without GitHub evidence.
+
+### A portfolio built for quality, not vanity metrics
+
+The long-term ambition is to grow the TRTT Voyage repository ecosystem substantially. Repositories should earn their place through a distinct purpose, useful README, clear provenance, maintained links and honest status. Each repository should be classified before curation: original product, active project, learning import, upstream fork, experiment, archive or reusable template. Empty duplicates are not growth.
 
 ## Project Governance & Transparency
 
