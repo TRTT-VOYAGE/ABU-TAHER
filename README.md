@@ -1,7 +1,7 @@
 <div align="center">
 
-# Engr. Abu Taher
-### Founder & Independent Builder — TRTT Voyage
+# TRTT Voyage — Diamond King HQ
+### Official GitHub Profile · Engr. Abu Taher · Founder & Independent Builder
 
 **TRTT Voyage — From Vision to Global Brand!**  
 **Explore Beyond. Discover Everything.**
