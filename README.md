@@ -46,6 +46,32 @@
 
 ---
 
+## 10-Second Professional Profile
+
+**ABU TAHER | SEO & AEO | AI-Driven Growth | Digital Product Development**  
+Europe · [GitHub Portfolio](https://github.com/TRTT-VOYAGE) · [TRTT Voyage](https://trttvoyage.com)
+
+Independent builder with approximately 12 years of overall professional experience across Bangladesh, Qatar and Europe. Civil Engineer turned Digital Product Builder.
+
+- **SEO & AEO:** Structured, trustworthy content designed to be understandable to search engines and AI systems.
+- **AI-Assisted Workflows:** ChatGPT configuration, governance, GitOps concepts and headless content-pipeline development.
+- **Digital Products:** Founder of TRTT Voyage; founder and builder of DR-DK SOVEREIGN AI OS, an evolving architecture.
+
+**Experience:** TRTT Voyage Founder (2022–Present) · Diet House Qatar (2018–2022) · Civil Engineer, KDS Logistics (2011–2017), including website SEO contribution.
+
+**Projects:** TRTT Voyage · DR-DK SOVEREIGN AI OS · A reported portfolio of 196 OS-related repositories/projects, including original work, forks and experiments (count and classification subject to repository verification).
+
+**Tools:** GitHub · GitLab · Vercel · Netlify · Cloudflare · Blogger · Ollama  
+**Education:** Chittagong Polytechnic Institute (CPI) · Civil Engineering background · Batch 2006–2007
+
+**Principle:** Quality over speed. Reliability over shortcuts. Evidence over exaggerated claims.
+
+**TRTT Voyage — Rise From Ashes | Diamond King**
+
+[Read the evidence-based CV](CV.md) for fuller details and qualifications.
+
+---
+
 ## Welcome to My Digital Universe
 
 I am **Engr. Abu Taher**, founder of **TRTT Voyage**, an independent builder based in **Sanluri, Italy**. My educational background includes **Chittagong Polytechnic (C.P.I.), Bangladesh**.
