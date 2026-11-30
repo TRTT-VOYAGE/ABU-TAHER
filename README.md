@@ -229,6 +229,8 @@ Travel information, prices, laws and provider terms can change. Verify important
 
 ## Professional CV — Portfolio Is the Proof
 
+**Product vision:** Firsthand builder perspective on reliable AI tools, memory continuity, accessible open/local AI and end-to-end project workflows. See the CV's “Product Vision & Firsthand AI-User Perspective” and “DR-DK SOVEREIGN AI OS” sections.
+
 **Don't Just Read My CV. Explore My Work.**
 
 - [Read the evidence-based CV](CV.md)
