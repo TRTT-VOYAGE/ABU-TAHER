@@ -227,6 +227,18 @@ Travel information, prices, laws and provider terms can change. Verify important
 </div>
 
 
+## Professional CV — Portfolio Is the Proof
+
+**Don't Just Read My CV. Explore My Work.**
+
+- [Read the evidence-based CV](CV.md)
+- [Explore GitHub projects and repositories](https://github.com/TRTT-VOYAGE)
+- [Visit TRTT Voyage](https://trttvoyage.com)
+
+The CV distinguishes overall professional experience from SEO experience, and original work from forks, adaptations and integrations. It does not claim unverified rankings, client results or that every portfolio project was built from scratch.
+
+---
+
 ## Security & Open-Source Governance
 
 - [Security Policy](SECURITY.md) — responsible private vulnerability reporting and secret handling.
