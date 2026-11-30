@@ -123,7 +123,9 @@ Working across these tools has shaped a practical product perspective on what AI
 
 ### Product Feedback: Agent Tools Must Deliver Real Work
 
-My experience with AI tools and integrations has made me critical of workflows that look impressive in a product directory but do not reliably help a real user finish a project. I use this as product feedback, not as a blanket claim that a particular provider or integration is useless. Tool quality should be judged by successful execution, transparency, affordability and user value.
+My experience with AI tools and integrations has made me critical of workflows that look impressive in a product directory but do not reliably help a real user finish a project. In one attempted TinyFish browser-automation workflow, execution was blocked by a negative wallet balance; that is one firsthand example of how access and usage constraints can interrupt a real task. It is not proof that every TinyFish use case fails. I use this as specific product feedback, not as a blanket claim that a provider or integration is useless. Tool quality should be judged by successful execution, transparent limits, affordability and user value.
+
+I also believe AI companies should involve active independent builders in product development—people who regularly work across repositories, deployment platforms and publishing systems—so product decisions reflect the realities of shipping and maintaining actual projects.
 
 ### Founder’s Vision — DR-DK SOVEREIGN AI OS
 
