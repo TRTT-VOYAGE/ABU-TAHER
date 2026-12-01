@@ -16,6 +16,8 @@
   &nbsp;·&nbsp;
   <a href="https://github.com/TRTT-VOYAGE">GITHUB ORGANIZATION</a>
   &nbsp;·&nbsp;
+  <a href="https://github.com/TRTT-VOYAGE/DR-DK-CORE-KERNEL"><strong>👑💎 DR-DK CORE KERNEL</strong></a>
+  &nbsp;·&nbsp;
   <a href="https://github.com/TRTT-VOYAGE/diamond-raja-diamond-king-learning-journey">LEARNING JOURNEY</a>
 </p>
 
