@@ -25,6 +25,8 @@
   &nbsp;·&nbsp;
   <a href="https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-AFFILIATE-COMPASS"><strong>📊 AFFILIATE COMPASS</strong></a>
   &nbsp;·&nbsp;
+  <a href="https://github.com/TRTT-VOYAGE/Zero-Trust-Secret-Backup-Guardian"><strong>🛡️ ZERO-TRUST BACKUP GUARDIAN</strong></a>
+  &nbsp;·&nbsp;
   <a href="https://github.com/TRTT-VOYAGE/Privacy-Ownership-Controls"><strong>🔐 PRIVACY OWNERSHIP CONTROLS</strong></a>
 </p>
 
