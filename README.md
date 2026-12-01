@@ -22,6 +22,8 @@
   <a href="https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-RISE-FROM-ASHES-STUDIO"><strong>🔥 RISE FROM ASHES STUDIO</strong></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-FREE-TOOLS"><strong>🧰 TRTT FREE TOOLS</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-AFFILIATE-COMPASS"><strong>📊 AFFILIATE COMPASS</strong></a>
 </p>
 
 <table>
