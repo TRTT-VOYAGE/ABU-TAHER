@@ -24,6 +24,8 @@
   <a href="https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-FREE-TOOLS"><strong>🧰 TRTT FREE TOOLS</strong></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-AFFILIATE-COMPASS"><strong>📊 AFFILIATE COMPASS</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/TRTT-VOYAGE/Privacy-Ownership-Controls"><strong>🔐 PRIVACY OWNERSHIP CONTROLS</strong></a>
 </p>
 
 <table>
