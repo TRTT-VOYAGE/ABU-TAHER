@@ -18,7 +18,8 @@
   &nbsp;·&nbsp;
   <a href="https://github.com/TRTT-VOYAGE/DR-DK-CORE-KERNEL"><strong>👑💎 DR-DK CORE KERNEL</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-">LEARNING JOURNEY</a>
+  <a href="https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-">LEARNING JOURNEY</a>  &nbsp;·&nbsp;
+  <a href="https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-RISE-FROM-ASHES-STUDIO"><strong>🔥 RISE FROM ASHES STUDIO</strong></a>
 </p>
 
 <table>
