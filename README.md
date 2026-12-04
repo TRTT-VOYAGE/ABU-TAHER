@@ -17,6 +17,12 @@
 
 </div>
 
+## Wiki — project knowledge index
+
+- [Wiki Home](wiki/Home.md)
+- [Governance and role](wiki/Evidence-Standards.md)
+- [Repository map / public links](wiki/Project-Links.md)
+
 ## About
 
 Independent builder based in Europe, with professional experience across Bangladesh, Qatar and Europe. Civil Engineering background, now focused on SEO/AEO, digital growth and AI-assisted product development.
