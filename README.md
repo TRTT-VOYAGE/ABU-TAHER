@@ -90,3 +90,27 @@ Each repository has its own purpose, source history, licence and implementation 
 - [Support Guide](SUPPORT.md)
 
 These documents describe repository policy; check GitHub Settings separately for the actual status of branch protection, secret scanning and other platform controls.
+
+## About this repository
+
+This is Abu Taher's public GitHub profile and portfolio hub. It connects the TRTT Voyage website, DR-DK SOVEREIGN AI OS, Command Center, Learning Journey and selected tools. Repository ownership and final project authority remain with Abu Taher; Diamond King is an AI collaborator.
+
+## Forkable, multi-repository architecture
+
+The DR-DK vision is to let **one governed repository coordinate up to 1,000 registered repositories** through reusable workflows, scoped permissions, approval gates, tests and audit records. This is a roadmap target—not a verified one-click capability. A fork alone grants no cross-repository access. Each repository must be registered, authorized and tested independently.
+
+See [FORKING.md](FORKING.md) for the safe onboarding model.
+
+## Resources
+
+- [README](README.md)
+- [Code of Conduct](CODE_OF_CONDUCT.md)
+- [Contributing](CONTRIBUTING.md)
+- [Security Policy](SECURITY.md)
+- [Support](SUPPORT.md)
+- [License](LICENSE)
+- [Repository metadata and Topics proposal](REPOSITORY-METADATA.md)
+
+## Language and implementation policy
+
+This is a profile and documentation repository. Markdown is its appropriate primary format. Do not add unrelated source code merely to change GitHub's language classification; implementation languages belong in the relevant product repositories.
