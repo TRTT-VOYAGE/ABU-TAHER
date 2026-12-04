@@ -321,3 +321,24 @@ The CV distinguishes overall professional experience from SEO experience, and or
 - [Support Guide](SUPPORT.md) — help and issue-routing guidance.
 
 These documents define project policy. They do not prove that GitHub branch protection, secret scanning, push protection, Dependabot alerts, or private vulnerability reporting are enabled; check repository Settings for actual platform status.
+
+---
+
+## How to evaluate this portfolio
+
+Use linked project repositories and supporting documents as primary evidence for specific technical claims. A project name or README describes scope; it does not independently prove authorship of every component, production use, customer adoption, revenue, certification or measurable outcome.
+
+For each project, distinguish:
+- **Created:** original work initiated and authored by the founder.
+- **Built with assistance:** work produced with AI or collaborator support, described accurately.
+- **Adapted or integrated:** work based on an upstream project, dependency or third-party service; preserve attribution and licence obligations.
+- **Experiment / prototype:** exploratory work that may not be production-ready.
+- **Verified / deployed:** use these labels only when a specific test result or live deployment has been checked and can be evidenced.
+
+## Professional evidence standard
+
+Employment dates, roles, skills and project outcomes should be supported by the CV, source records or other appropriate evidence. Do not infer a job title, qualification, client result or business metric from a repository. Where evidence is incomplete, describe the work narrowly and transparently.
+
+## Contact and collaboration
+
+For project collaboration, use the public contact destinations listed above or open an issue in the relevant repository. Do not publish private contact details or confidential project information. Technical contributions should use a focused feature branch and PR; production, publishing and merge decisions remain with the repository owner.
