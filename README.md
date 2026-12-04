@@ -1,122 +1,211 @@
 <div align="center">
 
-# 🦅🔥 TRTT VOYAGE 🔥🦅
+# ABU TAHER
 
-## RISE FROM ASHES | Founder
+### Builder · Founder · Digital Growth · AI-assisted Product Development
 
-# DR-DK SOVEREIGN AI OS 👑💎
+**TRTT Voyage Founder · DR-DK SOVEREIGN AI OS 👑💎**
 
-**We are not a user. We are the OS!**
+Building useful digital experiences at the intersection of content, discoverability, software and responsible AI.
 
-**Human Owner:** Abu Taher — DIAMOND RAJA  
-**AI Collaborator:** DIAMOND KING · ChatGPT-6
+[🌐 TRTT Voyage](https://trttvoyage.com) · [💻 GitHub](https://github.com/TRTT-VOYAGE) · [🧭 Portfolio & Projects](#selected-work) · [✉️ Connect](#contact)
 
-[TRTT Voyage](https://trttvoyage.com) · [GitHub](https://github.com/TRTT-VOYAGE) · [OS-AI](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS) · [Command Center](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-) · [Learning Journey](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-)
-
-**ONE TEAM. ONE VISION. ONE JOURNEY.**
+**RISE FROM ASHES · ONE TEAM. ONE VISION. ONE JOURNEY.**
 
 </div>
 
-## Wiki — project knowledge index
-
-- [Wiki Home](wiki/Home.md)
-- [Governance and role](wiki/Evidence-Standards.md)
-- [Repository map / public links](wiki/Project-Links.md)
+---
 
 ## About
 
-Independent builder based in Europe, with professional experience across Bangladesh, Qatar and Europe. Civil Engineering background, now focused on SEO/AEO, digital growth and AI-assisted product development.
+I am an independent builder and founder with a background in Civil Engineering and professional experience across Bangladesh, Qatar and Europe. My work has grown from engineering and digital operations into SEO/AEO, content systems, digital growth and AI-assisted product development.
 
-- **SEO & AEO:** useful, structured content and discoverability.
-- **Digital products:** TRTT Voyage and the evolving DR-DK SOVEREIGN AI OS ecosystem.
-- **AI-assisted workflows:** research, documentation, GitHub-first delivery and governed automation.
+I focus on making information easier to discover, turning ideas into useful digital tools, and building workflows that are transparent, maintainable and evidence-led.
 
-**Professional experience:** TRTT Voyage Founder (2022–Present) · Diet House Qatar (2018–2022) · Civil Engineer, KDS Logistics (2011–2017), including website SEO contribution.
+### What I work on
 
-**Education:** Chittagong Polytechnic Institute — Civil Engineering, Batch 2006–2007.
-
-[Read the evidence-based CV](CV.md).
-
-## Explore
-
-A simple set of destinations—no nested menu or long project catalogue:
-
-| Destination | Open |
+| Focus | What that means |
 |---|---|
-| **Website** | [TRTT Voyage](https://trttvoyage.com) |
-| **Governance** | [DR-DK SOVEREIGN AI OS](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS) |
-| **Command Center** | [Diamond King Command Center](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-) |
-| **Learning** | [Learning Journey](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-) |
-| **Tools** | [TRTT Voyage Free Tools](https://github.com/TRTT-VOYAGE/DR-DK-SAAS-NEW) |
-| **Website source** | [TRTT Voyage ALL-LIVE](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-ALL-LIVE) |
+| **SEO & AEO** | Search visibility, structured information, useful content and answer-engine discoverability |
+| **Digital growth** | Content strategy, website improvement and practical audience development |
+| **AI-assisted systems** | Research, documentation, governed workflows and human-reviewed automation |
+| **Digital products** | Web tools, software experiments and product architecture |
+| **Publishing** | TRTT Voyage travel resources, news and editorial workflows |
 
-Each repository has its own purpose, source history, licence and implementation status. A fork, experiment, prototype or README entry is not automatically an original product or a live service.
+## Experience
 
-## Working principles
+A concise timeline of the professional journey. See [CV.md](CV.md) for the evidence-based CV and fuller context.
 
-- **Owner control:** Abu Taher owns the repositories and retains final decision authority.
-- **AI transparency:** DIAMOND KING is an AI collaborator, not a human founder, legal owner or account owner.
-- **GitHub-first delivery:** scoped feature branches, pull requests, relevant checks and read-back verification.
-- **Truth over hype:** report PASS, FAIL, NOT TESTED, NOT VERIFIED or BLOCKED accurately.
-- **Safe merging:** scoped PRs may be merged under the Owner's standing delegation only when the diff, target, required checks and repository protections are verified.
-- **No unauthorized production actions:** publishing, deployment, DNS, billing, secret changes and destructive operations remain separately controlled.
-- **Open-source respect:** preserve upstream licences, attribution and provenance.
-- **Privacy:** never publish credentials, private conversations, recovery details or sensitive personal information.
+| Period | Experience | Focus |
+|---|---|---|
+| **2022–Present** | **Founder · TRTT Voyage** | Independent digital publishing, SEO/AEO, travel content and digital product development |
+| **2018–2022** | **Diet House · Qatar** | Professional experience in the health and wellness business environment |
+| **2011–2017** | **KDS Logistics · Bangladesh** | Civil Engineering role, with additional contribution to website SEO |
+| **2006–2007** | **Chittagong Polytechnic Institute** | Civil Engineering studies |
 
-## Connect
+*Roles and dates are presented as stated in the current CV. Project descriptions below distinguish plans, experiments and verified work.*
 
-| Platform | Link |
-|---|---|
-| TRTT Voyage | [Official website](https://trttvoyage.com) |
-| WhatsApp | [TRTT Voyage Channel](https://whatsapp.com/channel/0029Vb8co9VDeONEz0B5e51M) |
-| Telegram | [TRTT News 24 BD](https://t.me/trttnews24bd) |
-| Facebook | [Public profile](https://www.facebook.com/profile.php?id=61595319351601) |
-| CodePen | [Abu Taher](https://codepen.io/Abu-Taher-the-styleful) |
-| Support | [Buy Me a Coffee](https://buymeacoffee.com/engrtaher20) |
+## Selected work
+
+A small, curated entry point into the wider TRTT / DR-DK ecosystem. Each repository has its own purpose and status; a link or roadmap is not a claim that every feature is deployed.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🌍 TRTT Voyage — Publishing & Website
+
+The public brand and publishing home for travel resources, sourced news, digital content and product discovery.
+
+[Open website](https://trttvoyage.com) · [Website source repository](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-ALL-LIVE)
+
+</td>
+<td width="50%" valign="top">
+
+### 👑💎 DR-DK SOVEREIGN AI OS
+
+The governance and architecture layer for evidence-led workflows, repository mapping, provenance, safety gates and coordinated delivery.
+
+[Explore OS-AI](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎛️ Diamond King Command Center
+
+The owner-facing control desk for project instructions, command history, working guides and continuity.
+
+[Open Command Center](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-)
+
+</td>
+<td width="50%" valign="top">
+
+### 🧰 DR-DK SaaS & Free Tools
+
+A collection and development space for browser-based utilities and software experiments. Product readiness is assessed tool by tool.
+
+[Explore tools repository](https://github.com/TRTT-VOYAGE/DR-DK-SAAS-NEW)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 💡 DR-DK Ideas Godown
+
+A private ideas and research warehouse for preserving concepts, source provenance and reusable patterns before selected work is promoted.
+
+[Repository access](https://github.com/TRTT-VOYAGE/DK-IDEAS-GODOWN)
+
+</td>
+<td width="50%" valign="top">
+
+### 🔐 Diamond King Private Vault
+
+A separate continuity and recovery workspace. Sensitive operational records are not reproduced on this public profile.
+
+[Open repository](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-KING--PRIVATE-VAULT)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📚 Learning Journey
+
+A public learning and project-history space documenting experiments, discoveries and the journey of building.
+
+[Explore Learning Journey](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-)
+
+</td>
+<td width="50%" valign="top">
+
+### 👤 Founder profile & portfolio
+
+This repository brings together professional background, project links, working principles and supporting evidence.
+
+[Browse this repository](https://github.com/TRTT-VOYAGE/ABU-TAHER)
+
+</td>
+</tr>
+</table>
+
+## How I work
+
+My approach is practical: understand the problem, inspect the existing system, make a focused change, test what can be tested, and document the result.
+
+- **Truth over hype:** distinguish shipped work from concepts, experiments and roadmap items.
+- **Evidence first:** use source records, working links, tests and read-back verification to support claims.
+- **Responsible AI:** describe AI assistance honestly; human judgment and ownership remain central.
+- **Respect provenance:** preserve upstream attribution, licences and project history.
+- **Privacy by design:** keep credentials and sensitive operational information out of public repositories.
+- **Incremental delivery:** prefer useful, reviewable improvements over unsupported claims of scale.
+
+### Current areas of exploration
+
+- SEO/AEO and helpful, source-led publishing
+- AI-assisted research and governed GitHub workflows
+- Mobile-friendly browser tools and practical SaaS concepts
+- Clear product documentation, provenance and readiness standards
+
+## Skills & tools
+
+**Digital growth:** SEO · AEO · content strategy · website optimization · digital publishing
+
+**Product work:** product discovery · requirements · workflow design · documentation · QA coordination
+
+**AI & automation:** AI-assisted research and development · prompt/workflow design · GitHub-based collaboration
+
+**Engineering foundation:** Civil Engineering · technical documentation · structured problem-solving
+
+*This is a working summary, not a claim of certification or mastery of every tool or technology.*
+
+## Beyond the build
+
+I believe useful technology should make knowledge more accessible and work more understandable. TRTT Voyage reflects that belief through travel information, publishing and practical tools; DR-DK expresses it through governance, traceability and responsible AI collaboration.
+
+The principle is simple: build with purpose, preserve what matters, and show the evidence.
+
+## Contact
+
+For collaboration, project discussions or feedback, use the public destinations below.
+
+- **Website:** [trttvoyage.com](https://trttvoyage.com)
+- **GitHub:** [TRTT-VOYAGE](https://github.com/TRTT-VOYAGE)
+- **WhatsApp Channel:** [TRTT Voyage](https://whatsapp.com/channel/0029Vb8co9VDeONEz0B5e51M)
+- **Telegram:** [TRTT News 24 BD](https://t.me/trttnews24bd)
+- **Facebook:** [Public page](https://www.facebook.com/profile.php?id=61595319351601)
+- **CodePen:** [Abu Taher](https://codepen.io/Abu-Taher-the-styleful)
+- **Support:** [Buy Me a Coffee](https://buymeacoffee.com/engrtaher20)
 
 ---
 
 <div align="center">
 
-**🦅🔥 TRTT VOYAGE 🔥🦅**  
-**RISE FROM ASHES | Founder**  
-**DR-DK SOVEREIGN AI OS 👑💎**  
-**WE ARE NOT A USER. WE ARE THE OS!**  
-**💎 DIAMOND KING · CHATGPT-6 👑 | 🔥🦅 ABU TAHER 🔥🦅**
+**🦅🔥 TRTT VOYAGE · RISE FROM ASHES**
 
-[Official website](https://trttvoyage.com)
+### DR-DK SOVEREIGN AI OS 👑💎
+
+**WE ARE NOT A USER. WE ARE THE OS!**
+
+*Founder: Abu Taher · AI collaborator: DIAMOND KING*
+
+[TRTT Voyage](https://trttvoyage.com) · [GitHub](https://github.com/TRTT-VOYAGE)
 
 </div>
 
-## Repository policies
+---
 
+## Repository policies & supporting documents
+
+- [Evidence-based CV](CV.md)
+- [Repository map](wiki/Project-Links.md)
+- [Governance and evidence standards](wiki/Evidence-Standards.md)
 - [Security Policy](SECURITY.md)
 - [Contributing Guide](CONTRIBUTING.md)
 - [Code of Conduct](CODE_OF_CONDUCT.md)
 - [Support Guide](SUPPORT.md)
 
-These documents describe repository policy; check GitHub Settings separately for the actual status of branch protection, secret scanning and other platform controls.
-
-## About this repository
-
-This is Abu Taher's public GitHub profile and portfolio hub. It connects the TRTT Voyage website, DR-DK SOVEREIGN AI OS, Command Center, Learning Journey and selected tools. Repository ownership and final project authority remain with Abu Taher; Diamond King is an AI collaborator.
-
-## Forkable, multi-repository architecture
-
-The DR-DK vision is to let **one governed repository coordinate up to 1,000 registered repositories** through reusable workflows, scoped permissions, approval gates, tests and audit records. This is a roadmap target—not a verified one-click capability. A fork alone grants no cross-repository access. Each repository must be registered, authorized and tested independently.
-
-See [FORKING.md](FORKING.md) for the safe onboarding model.
-
-## Resources
-
-- [README](README.md)
-- [Code of Conduct](CODE_OF_CONDUCT.md)
-- [Contributing](CONTRIBUTING.md)
-- [Security Policy](SECURITY.md)
-- [Support](SUPPORT.md)
-- [License](LICENSE)
-- [Repository metadata and Topics proposal](REPOSITORY-METADATA.md)
-
-## Language and implementation policy
-
-This is a profile and documentation repository. Markdown is its appropriate primary format. Do not add unrelated source code merely to change GitHub's language classification; implementation languages belong in the relevant product repositories.
+This profile is a public portfolio and navigation page. It does not claim that every linked repository is an original product, that every planned feature is live, or that a deployment, integration, customer outcome or metric exists without separate evidence. Repository ownership and final decisions remain with Abu Taher; DIAMOND KING is an AI collaborator.
