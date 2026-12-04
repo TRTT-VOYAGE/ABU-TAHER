@@ -57,6 +57,41 @@
 
 ---
 
+## DR-DK and TRTT ecosystem role
+
+This profile is the public founder portfolio and professional identity page for Abu Taher. It links to the wider TRTT Voyage ecosystem while keeping each repository's purpose and authority distinct.
+
+| Repository / area | Role |
+|---|---|
+| TRTT Voyage | Public brand, website, publishing and digital network |
+| DR-DK SOVEREIGN AI OS | Governed workflow architecture, policies, registry and orchestration |
+| Diamond King Command Center | Independent owner-control desk and append-only project memory |
+| Learning Journey | Public learning resources, curated project history and product discovery |
+| Free Tools | Separate public utility collection; exact repository identity and live availability must be verified |
+| ABU-TAHER (this repository) | Founder profile, professional portfolio, evidence-backed experience and project navigation |
+| DR-DK Ideas Godown / Private Vault | Private repositories; contents are intentionally not exposed through this public profile |
+
+## Professional evidence and project-status policy
+
+- Distinguish professional employment history, independent projects, learning exercises, experiments, forks and adaptations.
+- Attribute upstream work and preserve applicable licences; do not present a fork or imported project as original work.
+- Treat repository counts as time-sensitive and classify them before using them as portfolio metrics.
+- Describe AI-assisted work transparently; the human founder retains ownership and final decisions.
+- A README, roadmap, prototype or architecture proposal is not proof of a production deployment, customer, revenue, certification or live integration.
+- Keep private records, credentials, personal recovery details and confidential family information out of this public profile.
+
+## DR-DK operating and delivery boundaries
+
+The portfolio may describe a GitHub-first workflow—inspection, scoped feature branch, reviewable commit, pull request, verification and read-back. Actual completion must be supported by repository evidence.
+
+- No direct push to `main`.
+- Every merge requires the Owner's explicit approval for that specific PR.
+- Do not deploy, publish, alter DNS, expose secrets or change production settings as part of a documentation-only task.
+- Report test and deployment status accurately, including **NOT TESTED** and **NOT VERIFIED** where applicable.
+- Keep the Command Center independent from OS-AI; shared links do not transfer ownership or governance authority.
+
+---
+
 ## 10-Second Professional Profile
 
 **ABU TAHER | SEO & AEO | AI-Driven Growth | Digital Product Development**  
@@ -105,7 +140,7 @@ My current focus includes **automated GitOps and AI-driven workflows**, a **head
       <h3>💡 IDEA UNIVERSE</h3>
       <strong>Imagine · Connect · Experiment</strong>
       <p>My original ideas, hypotheses, concept maps, prototypes and lessons from experiments.</p>
-      <a href="https://github.com/TRTT-VOYAGE/diamond-raja-diamond-king-learning-journey">EXPLORE THE JOURNEY REPOSITORY</a>
+      <a href="https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-">EXPLORE THE JOURNEY REPOSITORY</a>
     </td>
     <td width="33%" valign="top" align="center">
       <h3>🚀 SaaS UNIVERSE</h3>
@@ -152,8 +187,8 @@ Architecture proposal: [Master Franchise SaaS Architecture — PR for review](ht
 | Project | Purpose |
 |---|---|
 | [Diamond Raja & Diamond King Learning Journey](https://github.com/TRTT-VOYAGE/diamond-raja-diamond-king-learning-journey) · [Live experience](https://trtt-voyage.github.io/trttvoyage-ashes-fall-king/index.html) | Public learning journey and three-universe foundation |
-| [Diamond King Command Center](https://github.com/TRTT-VOYAGE/trttvoyage-diamond-king-chatgpt-6) | Project memory, operating guides and command-center documentation |
-| [TRTT Voyage Website & News Bot](https://github.com/TRTT-VOYAGE/Cocvghuj-trtt-news-bot) | Website source, web assets and publishing tools |
+| [Diamond King Command Center](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-) | Project memory, operating guides and command-center documentation |
+| [TRTT Voyage Website & News Bot](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-ALL-LIVE) | Website source, web assets and publishing tools |
 | [TRTT Rise From Ashes Studio](https://github.com/TRTT-VOYAGE/trtt-rise-from-ashes-studio) | Mobile-first writing and content workflow project |
 | [TRTT Muse Gift](https://github.com/TRTT-VOYAGE/trtt-muse-gift) | Separate creative project |
 | [TRTT Muse Diary](https://github.com/TRTT-VOYAGE/trttvoyage--muse-diary) | Separate creative and diary project |
@@ -234,7 +269,7 @@ I use a repeatable product workflow so that a repository is more than a name and
 
 ### GitHub delivery and delegated review
 
-Routine, low-risk GitHub PRs may be reviewed and merged under the standing Owner delegation after the changed files, diff, scope, mergeability and available checks are inspected. High-impact or irreversible work remains behind explicit Owner approval. No direct pushes to the default branch, no secret values in commits, and no claim of success without GitHub evidence.
+Every GitHub PR remains unmerged until the Owner explicitly approves that specific merge after reviewing the changed files, diff, scope, mergeability and available checks. Earlier approvals or general delegation do not authorize a later merge. No direct pushes to the default branch, no secret values in commits, and no claim of success without GitHub evidence.
 
 ### A portfolio built for quality, not vanity metrics
 
