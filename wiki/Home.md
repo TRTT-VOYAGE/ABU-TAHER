@@ -15,3 +15,8 @@ The AI collaborator must not claim human ownership, employment or authorship.
 
 ## Profile standard
 Truth over hype. Include only experience, skills, projects and outcomes that can be supported by a source or a clear owner-provided fact. Do not inflate titles, metrics, qualifications or product status.
+
+
+## Central OS-AI
+
+[DR-DK SOVEREIGN AI OS 👑💎](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS) is the central governance and architecture hub. This profile repository remains independently governed.
