@@ -1,30 +1,21 @@
 # DR-DK SOVEREIGN AI OS — Knowledge Wiki
 
-**Owner:** Abu Taher (DIAMOND RAJA)  
-**AI collaborator:** DIAMOND KING  
-**Program:** T-0 / 250  
-**Status:** Architecture and governance documentation in progress
+Owner: ABU TAHER — Owner & Founder  
+AI collaborator: DIAMOND KING  
+Program: T-0 / 300
 
 ## Mission
-Build a governed ecosystem of nine distinct SaaS products under the DR-DK SOVEREIGN AI OS. Each product remains independently identifiable and maintainable while sharing a common identity model, policy framework, audit vocabulary, and controlled automation.
+Govern nine distinct SaaS products under one operating system while preserving independent repositories, product boundaries, permissions, and release evidence. This Wiki is an operating reference, not proof that any feature or integration is live.
 
-This Wiki is the human-readable operating reference. The canonical, version-controlled policy source remains in the designated OS-AI repository. A Wiki page is not proof that an automation, integration, deployment, or SaaS capability is live.
-
-## Start here
+## Pages
 - [System Architecture](Architecture.md)
 - [Governance and Delivery Rules](Governance.md)
-- [One-Prompt / Multi-Repository Automation](Automation.md)
+- [One-Prompt Multi-Repository Automation](Automation.md)
 - [Nine-Product Registry](Product-Registry.md)
-- [T-0 / 250 Program](T0-250-Program.md)
-- [SaaS Roadmap and Readiness](SaaS-Roadmap.md)
+- [T-0 / 300 Program](T0-300-Program.md)
+- [SaaS Roadmap](SaaS-Roadmap.md)
+- [Memory and Audit Ledger](Memory-and-Audit-Ledger.md)
+- [Security and Access Control](Security-and-Access-Control.md)
 
-## Evidence language
-- **PASS** — directly verified by a recorded check or read-back.
-- **FAIL** — a check ran and failed.
-- **NOT TESTED** — no relevant test was executed.
-- **NOT VERIFIED** — evidence is insufficient to confirm the claim.
-- **BLOCKED** — a permission, dependency, or policy condition prevents progress.
-- **WAITING FOR OWNER** — an explicit Owner decision is required.
-
-## Non-negotiable principle
-Repository activity is not the same as product delivery. Count working features, tests, user value, and verified deployments—not just commits, pull requests, README edits, or lines changed.
+## Evidence labels
+PASS, FAIL, NOT TESTED, NOT VERIFIED, BLOCKED, WAITING FOR OWNER. Repository activity is not product delivery; prioritize tested behavior and user value.
