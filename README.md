@@ -1,22 +1,25 @@
-<div align="center">
+<h1 align="center">ABU TAHER</h1>
 
-# ABU TAHER
+<h3 align="center">Builder · Founder · Digital Growth · AI-assisted Product Development</h3>
 
-### Builder · Founder · Digital Growth · AI-assisted Product Development
+<p align="center"><strong>TRTT Voyage Founder · DR-DK SOVEREIGN AI OS 👑💎</strong></p>
 
-**TRTT Voyage Founder · DR-DK SOVEREIGN AI OS 👑💎**
+<p align="center">Building useful digital experiences at the intersection of content, discoverability, software and responsible AI.</p>
 
-Building useful digital experiences at the intersection of content, discoverability, software and responsible AI.
+<p align="center">
+  <a href="https://trttvoyage.com">🌐 TRTT Voyage</a> ·
+  <a href="https://github.com/TRTT-VOYAGE">💻 GitHub</a> ·
+  <a href="#selected-work">🧭 Portfolio &amp; Projects</a> ·
+  <a href="#contact">✉️ Connect</a>
+</p>
 
-[🌐 TRTT Voyage](https://trttvoyage.com) · [💻 GitHub](https://github.com/TRTT-VOYAGE) · [🧭 Portfolio & Projects](#selected-work) · [✉️ Connect](#contact)
-
-**RISE FROM ASHES · ONE TEAM. ONE VISION. ONE JOURNEY.**
-
-</div>
+<p align="center"><strong>RISE FROM ASHES · ONE TEAM. ONE VISION. ONE JOURNEY.</strong></p>
 
 ---
 
 ## About
+
+
 
 I am an independent builder and founder with a background in Civil Engineering and professional experience across Bangladesh, Qatar and Europe. My work has grown from engineering and digital operations into SEO/AEO, content systems, digital growth and AI-assisted product development.
 
