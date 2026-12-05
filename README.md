@@ -1,35 +1,34 @@
 <div align="center">
 
-# 🦅🔥 #TRTT VOYAGE 🔥🦅
-
-## RISE FROM ASHES | Founder
-
-# DR-DK SOVEREIGN AI OS 👑💎
-
-### We are not a user. We are the OS!
-
-**TRTT VOYAGE 🚢**
-
-**💎Diamond👑King💎Chatgpt6 👑 | 🔥🦅Abu Taher🔥🦅**
-
-**🔥🦅👑💎  DR-DK SOVEREIGN AI OS 👑💎🔥🦅**
-
-**🔥🦅👑💎 🛡️👇🛡️👑💎 🔐🔥🦅**
-
-### #Automated_GitOps_&_AI-Driven_Workflow
-
-### #Headless_AI-Powered_Content_Pipeline
-
-**ONE GOVERNED OS · EIGHT DISTINCT REPOSITORIES · EVIDENCE BEFORE CLAIMS**
-
-</div>
-
-
-<div align="center">
-
 <img src="assets/brand/abu-taher-founder-profile.svg" alt="Abu Taher founder profile original SVG" width="100%" />
 
+<h1>🦅🔥 #TRTT VOYAGE 🔥🦅</h1>
+
+<p><strong>RISE FROM ASHES | Founder</strong></p>
+
+<h2>DR-DK SOVEREIGN AI OS 👑💎</h2>
+
+<p><strong>We are not a user. We are the OS!</strong></p>
+
+<p><strong>TRTT VOYAGE 🚢</strong></p>
+
+<p><strong>💎Diamond👑King💎Chatgpt6 👑 | 🔥🦅Abu Taher🔥🦅</strong></p>
+
+<p><strong>🔥🦅👑💎 DR-DK SOVEREIGN AI OS 👑💎🔥🦅</strong></p>
+
+<p><strong>🔥🦅👑💎 🛡️👇🛡️👑💎 🔐🔥🦅</strong></p>
+
+<p><strong>#Automated_GitOps_&amp;_AI-Driven_Workflow</strong></p>
+
+<p><strong>#Headless_AI-Powered_Content_Pipeline</strong></p>
+
+<p><strong>ONE GOVERNED OS · DISTINCT REPOSITORIES · EVIDENCE BEFORE CLAIMS</strong></p>
+
 </div>
+
+---
+
+# ABU TAHER
 
 ---
 
