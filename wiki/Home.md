@@ -1,21 +1,15 @@
-# DR-DK SOVEREIGN AI OS — Knowledge Wiki
+# ABU TAHER — Founder Profile Wiki
 
-Owner: ABU TAHER — Owner & Founder  
-AI collaborator: DIAMOND KING  
-Program: T-0 / 300
-
-## Mission
-Govern nine distinct SaaS products under one operating system while preserving independent repositories, product boundaries, permissions, and release evidence. This Wiki is an operating reference, not proof that any feature or integration is live.
+This Wiki is the evidence index for the public founder profile and portfolio.
 
 ## Pages
-- [System Architecture](Architecture.md)
-- [Governance and Delivery Rules](Governance.md)
-- [One-Prompt Multi-Repository Automation](Automation.md)
-- [Nine-Product Registry](Product-Registry.md)
-- [T-0 / 300 Program](T0-250-Program.md)
-- [SaaS Roadmap](SaaS-Roadmap.md)
-- [Memory and Audit Ledger](Memory-and-Audit-Ledger.md)
-- [Security and Access Control](Security-and-Access-Control.md)
+- [Verified portfolio](Verified-Portfolio.md)
+- [Professional experience](Professional-Experience.md)
 
-## Evidence labels
-PASS, FAIL, NOT TESTED, NOT VERIFIED, BLOCKED, WAITING FOR OWNER. Repository activity is not product delivery; prioritize tested behavior and user value.
+## 👑💎 Navigation refresh — 2026-12-05
+
+Use the [Wiki Start Here guide](Start-Here.md) as the complete navigation page. It links the portfolio, professional history, evidence standards, governance, architecture, product registry, roadmap, and audit records.
+
+The file name `T0-250-Program.md` is retained to preserve existing links. Its current content describes the T-0 / 300 program; the filename is not a statement of the current target.
+
+This version-controlled documentation lives in the repository's `wiki/` folder. It is separate from the GitHub-native Wiki tab; the native Wiki page content has not been independently audited in this pass.
