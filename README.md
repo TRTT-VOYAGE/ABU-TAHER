@@ -212,3 +212,19 @@ For collaboration, project discussions or feedback, use the public destinations 
 - [Support Guide](SUPPORT.md)
 
 This profile is a public portfolio and navigation page. It does not claim that every linked repository is an original product, that every planned feature is live, or that a deployment, integration, customer outcome or metric exists without separate evidence. Repository ownership and final decisions remain with Abu Taher; DIAMOND KING is an AI collaborator.
+
+
+## 👑💎 TRTT Network Navigation
+
+Connect with the verified public TRTT Voyage ecosystem. Private repositories and backup stores are intentionally excluded.
+
+- [TRTT Voyage website](https://www.trttvoyage.com)
+- [DR-DK SOVEREIGN AI OS](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS)
+- [Diamond King Command Center](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-)
+- [TRTT Voyage source repository](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-ALL-LIVE)
+- [Learning Journey](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-)
+- [Free Tools & SaaS](https://github.com/TRTT-VOYAGE/DR-DK-SAAS-NEW)
+- [WhatsApp](https://whatsapp.com/channel/0029Vb8co9VDeONEz0B5e51M) · [Telegram](https://t.me/trttnews24bd) · [Facebook](https://www.facebook.com/profile.php?id=61595319351601) · [CodePen](https://codepen.io/Abu-Taher-the-styleful) · [Buy Me a Coffee](https://buymeacoffee.com/engrtaher20)
+- [Vercel project URL](https://cocvghuj-trtt-news-bot.vercel.app/) — public availability not independently verified.
+
+Cloudflare public destination URL is not listed yet.
