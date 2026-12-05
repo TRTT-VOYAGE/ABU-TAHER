@@ -24,6 +24,13 @@
 
 </div>
 
+
+<div align="center">
+
+<img src="assets/brand/abu-taher-founder-profile.svg" alt="Abu Taher founder profile original SVG" width="100%" />
+
+</div>
+
 ---
 
 <h1 align="center">ABU TAHER</h1>
