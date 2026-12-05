@@ -228,3 +228,12 @@ Connect with the verified public TRTT Voyage ecosystem. Private repositories and
 - [Vercel project URL](https://cocvghuj-trtt-news-bot.vercel.app/) — public availability not independently verified.
 
 Cloudflare public destination URL is not listed yet.
+
+## Privacy, security and portfolio rights
+
+- This profile is a public professional portfolio. Publish only information intentionally approved for public display; do not commit private contact details, identity documents, credentials or private family records.
+- Keep CV claims evidence-based and distinguish employment history, personal projects, prototypes, planned features and independently verified outcomes.
+- Review screenshots, metadata, downloadable files and external links for personal data before publication.
+- The root MIT license applies only to eligible first-party material within its stated scope. It does not grant rights to personal identity, photographs, trademarks, third-party work or imported assets.
+- See [Security Baseline](docs/SECURITY-BASELINE.md), [License & Provenance](docs/LICENSE-AND-PROVENANCE.md) and [Third-Party Notices](THIRD-PARTY-NOTICES.md).
+- Account-level GitHub protections, historical secret scans and full asset-rights audit remain NOT VERIFIED / NOT TESTED unless separately evidenced.
