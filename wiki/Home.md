@@ -19,3 +19,15 @@ Govern nine distinct SaaS products under one operating system while preserving i
 
 ## Evidence labels
 PASS, FAIL, NOT TESTED, NOT VERIFIED, BLOCKED, WAITING FOR OWNER. Repository activity is not product delivery; prioritize tested behavior and user value.
+
+## 👑💎 Founder profile navigation — 2026-12-05
+
+The founder-profile pages in this repository are indexed separately below. Use the [Founder Profile & Portfolio Start Here guide](Start-Here.md) for the complete navigation map.
+
+- [Verified Portfolio](Verified-Portfolio.md)
+- [Professional Experience](Professional-Experience.md)
+- [Evidence and Claim Standards](Evidence-Standards.md)
+
+The existing Wiki Home text above is preserved as it appeared on `main`. This additive section provides the founder-profile route without replacing the existing OS-AI knowledge-base content.
+
+The file name `T0-250-Program.md` is retained to preserve existing links. Its current content describes the T-0 / 300 program.
