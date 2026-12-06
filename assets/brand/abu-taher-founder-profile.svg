@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">ABU TAHER — TRTT Voyage</title><desc id="desc">Original DR-DK visual identity for ABU TAHER. FOUNDER · BUILDER · DIGITAL GROWTH · PRODUCT.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#11152D"/><stop offset="1" stop-color="#25213E"/></linearGradient><linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#D6A542"/><stop offset="1" stop-color="#67E8F9"/></linearGradient></defs>
+<rect width="1200" height="320" rx="28" fill="url(#bg)"/><circle cx="70" cy="40" r="180" fill="#D6A542" opacity=".06"/><circle cx="1120" cy="290" r="220" fill="#67E8F9" opacity=".05"/>
+<path d="M64 70 H600" stroke="url(#line)" stroke-width="4" stroke-linecap="round"/>
+<text x="70" y="132" fill="#FFFFFF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="34" font-weight="800" letter-spacing="1">ABU TAHER</text>
+<text x="72" y="174" fill="#D6A542" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="2">FOUNDER · BUILDER · DIGITAL GROWTH · PRODUCT</text>
+<text x="72" y="258" fill="#FFFFFF" opacity=".72" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" letter-spacing="3">TRTT VOYAGE · DR-DK SOVEREIGN AI OS</text>
+<path d="M70 282 H570" stroke="#FFFFFF" stroke-width="1" opacity=".22"/>
+<circle cx="885" cy="150" r="105" fill="none" stroke="#D6A542" stroke-width="4"/><circle cx="885" cy="150" r="82" fill="#11152D" stroke="#67E8F9" stroke-width="2"/><text x="885" y="172" fill="#FFFFFF" font-size="64" font-weight="800" text-anchor="middle">AT</text><ellipse cx="885" cy="150" rx="145" ry="48" fill="none" stroke="#D6A542" stroke-width="3" transform="rotate(-25 885 150)"/><circle cx="1018" cy="88" r="9" fill="#D6A542"/>
+</svg>
