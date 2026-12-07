@@ -10,8 +10,8 @@ This page is a curated directory of projects with an identifiable TRTT purpose. 
 
 | Repository | Focus |
 |---|---|
-| [Cocvghuj-trtt-news-bot](https://github.com/TRTT-VOYAGE/Cocvghuj-trtt-news-bot) | TRTT Voyage website and publishing source |
-| [trttvoyage-diamond-king-chatgpt-6](https://github.com/TRTT-VOYAGE/trttvoyage-diamond-king-chatgpt-6) | Command center, project memory, and operating documentation |
+| [TRTT-Voyage-Publishing-Website](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website) | TRTT Voyage website and publishing source |
+| [TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-) | Command center, project memory, and operating documentation |
 | [trtt-rise-from-ashes-studio](https://github.com/TRTT-VOYAGE/trtt-rise-from-ashes-studio) | Mobile-first writing studio |
 | [trtt-muse-gift](https://github.com/TRTT-VOYAGE/trtt-muse-gift) | Muse creative project |
 | [trttvoyage--muse-diary](https://github.com/TRTT-VOYAGE/trttvoyage--muse-diary) | Muse diary project |
