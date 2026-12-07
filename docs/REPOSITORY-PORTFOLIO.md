@@ -155,7 +155,7 @@ The connected Vercel team is **TRTT** (`trtt6`), on the **Hobby** plan. The foll
 
 | Project | Connected GitHub source | Production status | Deployed commit |
 |---|---|---|---|
-| `cocvghuj-trtt-news-bot` | [TRTT-Voyage-Publishing-Website](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website) | READY — main | `8d6eb182` |
+| `TRTT-Voyage-Publishing-Website` | [TRTT-Voyage-Publishing-Website](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website) | READY — main | `8d6eb182` |
 | `trtt-muse-gift` | [trtt-muse-gift](https://github.com/TRTT-VOYAGE/trtt-muse-gift) | READY — main | `0c8fb03d` |
 | `trttvoyage-muse-diary` | [trttvoyage--muse-diary](https://github.com/TRTT-VOYAGE/trttvoyage--muse-diary) | READY — main | `5906e012` |
 
