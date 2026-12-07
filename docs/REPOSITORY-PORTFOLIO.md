@@ -18,7 +18,7 @@ This directory provides a transparent index of the public repositories visible i
 | [trtt-muse-gift](https://github.com/TRTT-VOYAGE/trtt-muse-gift) | Separate creative AI-learning project. |
 | [trttvoyage--muse-diary](https://github.com/TRTT-VOYAGE/trttvoyage--muse-diary) | Separate personal/creative project. |
 | [Diamond-King-trttmagic.html](https://github.com/TRTT-VOYAGE/Diamond-King-trttmagic.html) | Separate legacy command-center archive. |
-| [TRTT-Voyage-Publishing-Website-fix](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website-fix) | Repository retained for separate inspection; its current purpose is not yet verified. |
+| [Legacy news-bot fix repository (NOT VERIFIED; no active source link)](https://github.com/TRTT-VOYAGE/Legacy news-bot fix repository (NOT VERIFIED; no active source link)) | Repository retained for separate inspection; its current purpose is not yet verified. |
 
 ## Personal Account — Public Repository Inventory
 
@@ -36,7 +36,7 @@ The following is an inventory, not a claim that every repository is authored or 
 - [cluster-api](https://github.com/TRTT-VOYAGE/cluster-api)
 - [TRTT-VOYAGE](https://github.com/TRTT-VOYAGE/ABU-TAHER) — this profile repository
 - [TRTT-Voyage-Publishing-Website](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website)
-- [TRTT-Voyage-Publishing-Website-fix](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website-fix)
+- [Legacy news-bot fix repository (NOT VERIFIED; no active source link)](https://github.com/TRTT-VOYAGE/Legacy news-bot fix repository (NOT VERIFIED; no active source link))
 - [DeepTutor](https://github.com/TRTT-VOYAGE/DeepTutor)
 - [diagram-design](https://github.com/TRTT-VOYAGE/diagram-design)
 - [Diamond-King-trttmagic.html](https://github.com/TRTT-VOYAGE/Diamond-King-trttmagic.html)
@@ -132,7 +132,7 @@ GitHub repository metadata was checked for all 49 personal-account repositories.
 
 ## Non-Fork Personal Repositories
 
-The 9 non-fork repositories returned by GitHub metadata are: `TRTT-VOYAGE`, `TRTT-Voyage-Publishing-Website`, `TRTT-Voyage-Publishing-Website-fix`, `Diamond-King-trttmagic.html`, `trtt-diamond-king-private-vault` (private), `trtt-muse-gift`, `trtt-rise-from-ashes-studio`, `trttvoyage--muse-diary`, and `TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-`.
+The 9 non-fork repositories returned by GitHub metadata are: `TRTT-VOYAGE`, `TRTT-Voyage-Publishing-Website`, `Legacy news-bot fix repository (NOT VERIFIED; no active source link)`, `Diamond-King-trttmagic.html`, `trtt-diamond-king-private-vault` (private), `trtt-muse-gift`, `trtt-rise-from-ashes-studio`, `trttvoyage--muse-diary`, and `TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-`.
 
 ## Organization Fork Map
 
@@ -188,7 +188,7 @@ The public social URLs in the profile README were taken from links previously su
 | Main website/app | [#140](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website/pull/140) | TRTT Voyage identity, legal pages, menu, tools, Vercel build |
 | Blogger theme | [#141](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website/pull/141) | Diamond Horizon theme candidate; install only after backup/preview |
 | Diamond King command center | [#33](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-/pull/33), [#34](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-/pull/34) | README identity and repository catalogue are separate changes |
-| Legacy fix placeholder | [#2](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website-fix/pull/2) | English status; repository purpose remains NOT VERIFIED |
+| Legacy fix placeholder | [#2](https://github.com/TRTT-VOYAGE/Legacy news-bot fix repository (NOT VERIFIED; no active source link)/pull/2) | English status; repository purpose remains NOT VERIFIED |
 | Muse Gift | [#4](https://github.com/TRTT-VOYAGE/trtt-muse-gift/pull/4) | English README; older overlapping alternative PR #3 also remains open |
 | Muse Diary | [#2](https://github.com/TRTT-VOYAGE/trttvoyage--muse-diary/pull/2) | English README; older overlapping alternative PR #1 also remains open |
 | Rise From Ashes Studio | [#3](https://github.com/TRTT-VOYAGE/trtt-rise-from-ashes-studio/pull/3) | English public identity and disclaimer |
