@@ -102,6 +102,34 @@ Other repositories, including private continuity and idea stores, retain their o
 
 ---
 
+## 📊 Live GitHub Stats & 100,000 Contribution Vision
+
+<div align="center">
+
+[![TRTT-VOYAGE GitHub Stats](https://ghstats.dev/api/card?username=TRTT-VOYAGE&theme=midnight&bg=11152D&text=FFFFFF&title_color=D6A542&icon_color=FFD700&border_color=B77991)](https://github.com/TRTT-VOYAGE)
+
+[![TRTT-VOYAGE Contribution Graph](https://ghstats.dev/api/profile?username=TRTT-VOYAGE&type=contributions&theme=dark&bg=11152D&panel=11152D&text=FFFFFF&muted=B77991&accent=D6A542&border=B77991)](https://github.com/TRTT-VOYAGE)
+
+[![TRTT-VOYAGE Top Languages](https://ghstats.dev/api/langs?username=TRTT-VOYAGE&theme=midnight&layout=donut&bg=11152D&text=FFFFFF&title_color=D6A542&border_color=B77991)](https://github.com/TRTT-VOYAGE)
+
+</div>
+
+### 🎯 Mission Milestone Tracker — 2017 → 1 January 2027
+
+| Metric | Current / Target | Verification rule |
+| :--- | :--- | :--- |
+| **Journey timeline** | `2017 — Present` | Founder-stated journey marker; not a claim that GitHub contributions began in 2017 |
+| **Repository inventory** | `251 repositories` — inventory snapshot: 247 public, 4 private | Inventory snapshot only; not all repositories are active or governed by OS-AI |
+| **OS-AI core scope** | `9 designated repositories` | Core governance scope; wider rollout remains subject to audit and evidence |
+| **Contribution vision** | `100,000 real contributions` | Long-term target; no artificial commits, spam or fabricated metrics |
+| **Official OS-AI launch** | `1 January 2027` — planned | Target milestone, not a claim of completed public launch |
+
+**Contribution integrity:** GitHub contributions are earned through genuine work recognised by GitHub. The live cards above are third-party visualizations of public GitHub data and may be delayed or unavailable. The official source of record remains the [TRTT-VOYAGE GitHub profile and contribution graph](https://github.com/TRTT-VOYAGE).
+
+**Stats provider:** [GHStats](https://ghstats.dev/) · [Provider source and API documentation](https://github.com/rowkavdev/GitHub-profile-stats). Cards refresh independently; provider uptime and each image response have not been tested as part of this README change.
+
+---
+
 ## About
 
 
