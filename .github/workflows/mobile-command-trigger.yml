@@ -1,0 +1,107 @@
+name: 📱 Mobile Founder Command Trigger
+
+on:
+  pull_request:
+    paths:
+      - "README.md"
+      - "scripts/verify_rules.py"
+      - ".github/workflows/mobile-command-trigger.yml"
+  workflow_dispatch:
+    inputs:
+      task_title:
+        description: "Short task title (letters, numbers and basic punctuation)"
+        type: string
+        required: true
+        default: "Scoped OS-AI Update"
+      target_note:
+        description: "Task context or evidence note (single line, up to 300 characters)"
+        type: string
+        required: true
+        default: "Owner-requested task intake; implementation requires a separate reviewed change."
+
+permissions:
+  contents: read
+
+concurrency:
+  group: mobile-founder-command-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  validate-rules:
+    if: github.event_name == 'pull_request'
+    permissions:
+      contents: read
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the pull request
+        uses: actions/checkout@v4
+      - name: Verify the Six Original Rules
+        run: python3 scripts/verify_rules.py
+
+  dispatch-to-review:
+    if: github.event_name == 'workflow_dispatch' && github.actor == 'TRTT-VOYAGE'
+    permissions:
+      contents: write
+      pull-requests: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out the default branch
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Verify the Six Original Rules
+        run: python3 scripts/verify_rules.py
+
+      - name: Validate inputs and append an audit-only task intake
+        env:
+          TASK_TITLE: ${{ inputs.task_title }}
+          TARGET_NOTE: ${{ inputs.target_note }}
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          import re
+          from datetime import datetime, timezone
+          from pathlib import Path
+
+          title = os.environ.get("TASK_TITLE", "").strip()
+          note = os.environ.get("TARGET_NOTE", "").strip()
+          if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9 ._:/()()-]{0,79}", title):
+              raise SystemExit("FAIL: task title must be 1-80 safe ASCII characters.")
+          if not note or len(note) > 300 or any(ord(ch) < 32 or ord(ch) == 127 for ch in note):
+              raise SystemExit("FAIL: task note must be 1-300 characters on one line.")
+          timestamp = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+          record = (
+              f"- **{timestamp}** | title={json.dumps(title, ensure_ascii=False)}"
+              f" | note={json.dumps(note, ensure_ascii=False)}\n"
+          )
+          path = Path("memory/audit/mobile-log.md")
+          path.parent.mkdir(parents=True, exist_ok=True)
+          with path.open("a", encoding="utf-8") as handle:
+              if not path.exists() or path.stat().st_size == 0:
+                  handle.write("# Mobile Founder Command — Intake Audit\n\n")
+              handle.write(record)
+          PY
+
+      - name: Create a scoped branch and open an Owner-review PR
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GITHUB_RUN_ID: ${{ github.run_id }}
+          GITHUB_RUN_ATTEMPT: ${{ github.run_attempt }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          BRANCH_NAME="feat/mobile-intake-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          git config user.name "DR-DK Sovereign OS"
+          git config user.email "actions@users.noreply.github.com"
+          git checkout -b "$BRANCH_NAME"
+          git add memory/audit/mobile-log.md
+          git commit -m "docs: record mobile task intake"
+          git push origin "$BRANCH_NAME"
+          gh pr create \
+            --title "📱 Mobile task intake ${GITHUB_RUN_ID}" \
+            --body "This PR contains an audit-only mobile task request. It does not execute the requested task, merge code, publish content or deploy services. Owner review and a separate implementation PR are required." \
+            --base main \
+            --head "$BRANCH_NAME"

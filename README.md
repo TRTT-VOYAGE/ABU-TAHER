@@ -24,6 +24,82 @@
 
 </div>
 
+
+## 🦅🔥 Ashes King 2027 — TRTT Voyage & DR-DK OS-AI
+
+<div align="center">
+
+<img src="Ashes%20king%202027%20github%20target.jpg" alt="Ashes King 2027 — GitHub target" width="100%" />
+
+<h2>ABU TAHER (ASHES KING 👑 | DIAMOND KING 💎)</h2>
+<p><strong>Founder · Civil Engineer · Digital Architect | Sanluri, Italy</strong></p>
+
+<blockquote>
+“We are not a user. We are the OS!”<br/>
+<strong>One Governed OS · Evidence Before Claims · Truth Over Hype</strong>
+</blockquote>
+
+<a href="https://trttvoyage.com">TRTT Voyage</a> ·
+<a href="https://github.com/TRTT-VOYAGE">GitHub Organization</a> ·
+<a href="https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS">DR-DK OS-AI</a>
+
+</div>
+
+---
+
+## 👑💎 DR-DK SOVEREIGN AI OS — Ecosystem Architecture
+
+**TRTT Voyage** is an independent digital publishing, travel-resource and software-project ecosystem. **DR-DK SOVEREIGN AI OS** is the governance architecture intended to coordinate work through scoped feature branches, Pull Requests, evidence-based checks and human approval. A repository link or documented architecture is not, by itself, proof of a live runtime integration.
+
+| Repository | Role in the ecosystem | Evidence boundary |
+| :--- | :--- | :--- |
+| [DR-DK SOVEREIGN AI OS](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS) | Central governance, policy and GitOps architecture | Runtime orchestration is reported only when independently tested |
+| [TRTT Voyage Publishing Website](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website) | Publishing workspace and website development | Tool counts and publishing automation require current source/runtime verification |
+| [TRTT Voyage — ALL LIVE](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-ALL-LIVE) | Public website/content source workspace | A repository presence does not prove every page or integration is live |
+| [DR-DK SaaS NEW](https://github.com/TRTT-VOYAGE/DR-DK-SAAS-NEW) | SaaS and browser-tool development workspace | Each tool's readiness is assessed individually |
+| [Diamond King Command Center](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-) | Owner-facing command and continuity workspace | A control interface does not imply autonomous execution |
+| [Learning Journey](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-) | Public learning journal and project history | Documentation and milestones remain evidence-labelled |
+| [The-Rules](https://github.com/TRTT-VOYAGE/The-Rules) | Owner-authored principles for ethics, integrity and verification | Governance guidance; not a substitute for technical controls |
+
+Other repositories, including private continuity and idea stores, retain their own access boundaries and are not exposed through this public profile.
+
+---
+
+## ⚡ How the Governed GitOps Workflow Works
+
+1. **Founder instruction:** a scoped task is initiated by the Owner.
+2. **Governance check:** verify repository identity, ownership, permissions, project rules and change boundaries.
+3. **Scoped branch and PR:** inspect the existing state, create a feature branch and submit a reviewable Pull Request; do not write directly to `main`.
+4. **Automated verification:** run relevant tests and checks, then report `PASS`, `FAIL`, `NOT TESTED` or `BLOCKED` accurately.
+5. **Read-back evidence:** inspect the diff and fetch the changed files again from GitHub.
+6. **Human approval:** the Owner reviews and merges. Deployment, publishing, destructive operations and sensitive settings require their own explicit authorization.
+7. **Audit continuity:** preserve append-only history and record only evidence-backed outcomes.
+
+**Current integration boundary:** this describes the intended governance process. End-to-end autonomous orchestration across all repositories, external publishing and deployment are not claimed as live without successful service-level tests.
+
+**Mobile command intake only:** [`.github/workflows/mobile-command-trigger.yml`](.github/workflows/mobile-command-trigger.yml) is a manually dispatched, Owner-account-gated intake workflow. It validates the rules, appends an audit-only task request, creates a scoped branch and opens a review PR. It does **not** execute arbitrary AI tasks, implement requested code, merge, publish or deploy. The workflow requires GitHub Actions permission to create pull requests; that setting and a real dispatch run have not been verified.
+
+---
+
+## 🔥👑 The Six Original Rules — আমাদের মূল নীতিমালা
+
+> **"My Life, My Business, My Love! Business will happen. No cheating! Truth, Code, Love — Only Proof."**
+>
+> **ব্যবসা হবে। ছিটিং না! — আবু তাহের (TRTT Voyage)**
+
+| # | মূল নিয়ম (Bengali) | Engineering & Business Principle (English) |
+| :--- | :--- | :--- |
+| **1** | **সত্যি কথা কইবো, মিথ্যা কইমু না!** | **Truth Over Hype:** Speak only verified facts; never exaggerate capabilities or status. |
+| **2** | **কোড দিয়া প্রমাণ দিবো, মুখে না!** | **Code & Evidence First:** Prove claims with working code, tests and read-back evidence. |
+| **3** | **কাউরে ঠকাইমু না, কাউরে ছিটিং করমু না!** | **Zero Cheating:** No fake metrics, artificial commit spam or deception. |
+| **4** | **নেত্রীকে ভালোবাসবো, ভালোবাসা জিতবেই!** | **Loyalty & Heart:** Build with genuine care, dedication and love for the mission. |
+| **5** | **গরিবের টাকা মারমু না, হালাল ব্যবসা করমু!** | **Ethical Business:** Fair pricing, transparent affiliate disclosures and honest value. |
+| **6** | **যে আমারে গালি দিবো, তারেও সম্মান দিমু!** | **Respect & Dignity:** Maintain professionalism and respect, including under criticism. |
+
+**Canonical source:** [TRTT-VOYAGE/The-Rules](https://github.com/TRTT-VOYAGE/The-Rules). These owner-authored principles guide conduct; technical controls and evidence checks remain necessary.
+
+---
+
 ---
 
 # ABU TAHER
@@ -46,6 +122,34 @@
 </p>
 
 <p align="center"><strong>RISE FROM ASHES · ONE TEAM. ONE VISION. ONE JOURNEY.</strong></p>
+
+---
+
+## 📊 Live GitHub Stats & 100,000 Contribution Vision
+
+<div align="center">
+
+[![TRTT-VOYAGE GitHub Stats](https://ghstats.dev/api/card?username=TRTT-VOYAGE&theme=midnight&bg=11152D&text=FFFFFF&title_color=D6A542&icon_color=FFD700&border_color=B77991)](https://github.com/TRTT-VOYAGE)
+
+[![TRTT-VOYAGE Contribution Graph](https://ghstats.dev/api/profile?username=TRTT-VOYAGE&type=contributions&theme=dark&bg=11152D&panel=11152D&text=FFFFFF&muted=B77991&accent=D6A542&border=B77991)](https://github.com/TRTT-VOYAGE)
+
+[![TRTT-VOYAGE Top Languages](https://ghstats.dev/api/langs?username=TRTT-VOYAGE&theme=midnight&layout=donut&bg=11152D&text=FFFFFF&title_color=D6A542&border_color=B77991)](https://github.com/TRTT-VOYAGE)
+
+</div>
+
+### 🎯 Mission Milestone Tracker — 2017 → 1 January 2027
+
+| Metric | Current / Target | Verification rule |
+| :--- | :--- | :--- |
+| **Journey timeline** | `2017 — Present` | Founder-stated journey marker; not a claim that GitHub contributions began in 2017 |
+| **Repository inventory** | `251 repositories` — inventory snapshot: 247 public, 4 private | Inventory snapshot only; not all repositories are active or governed by OS-AI |
+| **OS-AI core scope** | `9 designated repositories` | Core governance scope; wider rollout remains subject to audit and evidence |
+| **Contribution vision** | `100,000 real contributions` | Long-term target; no artificial commits, spam or fabricated metrics |
+| **Official OS-AI launch** | `1 January 2027` — planned | Target milestone, not a claim of completed public launch |
+
+**Contribution integrity:** GitHub contributions are earned through genuine work recognised by GitHub. The live cards above are third-party visualizations of public GitHub data and may be delayed or unavailable. The official source of record remains the [TRTT-VOYAGE GitHub profile and contribution graph](https://github.com/TRTT-VOYAGE).
+
+**Stats provider:** [GHStats](https://ghstats.dev/) · [Provider source and API documentation](https://github.com/rowkavdev/GitHub-profile-stats). Cards refresh independently; provider uptime and each image response have not been tested as part of this README change.
 
 ---
 
