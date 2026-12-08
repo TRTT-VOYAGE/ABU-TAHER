@@ -1,6 +1,11 @@
 name: 📱 Mobile Founder Command Trigger
 
 on:
+  pull_request:
+    paths:
+      - "README.md"
+      - "scripts/verify_rules.py"
+      - ".github/workflows/mobile-command-trigger.yml"
   workflow_dispatch:
     inputs:
       task_title:
@@ -15,16 +20,29 @@ on:
         default: "Owner-requested task intake; implementation requires a separate reviewed change."
 
 permissions:
-  contents: write
-  pull-requests: write
+  contents: read
 
 concurrency:
   group: mobile-founder-command-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
+  validate-rules:
+    if: github.event_name == 'pull_request'
+    permissions:
+      contents: read
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the pull request
+        uses: actions/checkout@v4
+      - name: Verify the Six Original Rules
+        run: python3 scripts/verify_rules.py
+
   dispatch-to-review:
-    if: github.actor == 'TRTT-VOYAGE'
+    if: github.event_name == 'workflow_dispatch' && github.actor == 'TRTT-VOYAGE'
+    permissions:
+      contents: write
+      pull-requests: write
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
