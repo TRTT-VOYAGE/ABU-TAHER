@@ -1,0 +1,22 @@
+# Evidence Record — Six Original Rules and Mobile Founder Command Intake
+
+- Recorded: 2026-12-08
+- Repository: https://github.com/TRTT-VOYAGE/ABU-TAHER
+- Pull request: https://github.com/TRTT-VOYAGE/ABU-TAHER/pull/37
+- Branch: `docs/ashes-king-2027-ecosystem-profile`
+- README commit: `350fa7ea66dc0ff05fd4d432f80802e30301be61`
+- README read-back blob: `f7a94899ce8c62343d20d094352bbb4c28733c11`
+- Verifier commit: `05cadaa7c9c5a91be401480e124b7ee71b61b2a0`
+- Workflow commits: `717197775a50d291e014f61639dc8801667bf626`, then `c720a061e4a9c2447da1fa0a3c34d5342f50f410`
+- Verifier read-back blob: `0f436bd410032ebc5bf0f3ba4a958b0f9e932134`
+- Workflow read-back blob: `e88d2df6fca64299d68d64539c494c0113bfc23e`
+- Hero: retained existing `assets/brand/abu-taher-founder-profile.svg` after confirming the proposed PNG `assets/brand/trtt-voyage-green-merger-banner.png` is absent from the repository.
+- Six Original Rules: all six Bengali rules added verbatim with English interpretations and canonical source link to `TRTT-VOYAGE/The-Rules`.
+- Mobile workflow: manual `workflow_dispatch`, Owner account gate (`github.actor == 'TRTT-VOYAGE'`), title/note validation, append-only audit intake, unique feature branch and PR creation. It does not execute arbitrary AI tasks, implement code, merge, publish or deploy.
+- Workflow permissions: default read-only; only the dispatch job receives `contents: write` and `pull-requests: write`. No `issues: write`, no auto-merge command.
+- Pull-request validation job runs the Six Original Rules verifier with read-only permissions when the README, verifier or workflow changes.
+- Structural read-back checks: hero SVG exists; canonical links present; six Bengali rules present; workflow is manual/Owner-gated; inputs are validated; no auto-merge; existing stats and portfolio sections preserved — PASS.
+- GitHub Actions execution for this new workflow: pending/NOT TESTED at record creation.
+- GitHub Actions repository setting allowing workflows to create PRs: NOT VERIFIED; may block dispatch PR creation until Owner enables it.
+- Local YAML parser/actionlint validation: NOT RUN.
+- No workflow was dispatched; no PR was auto-created by the workflow; no merge, deployment, publishing or production setting was changed.
