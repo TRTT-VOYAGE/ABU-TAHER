@@ -77,6 +77,29 @@ Other repositories, including private continuity and idea stores, retain their o
 
 **Current integration boundary:** this describes the intended governance process. End-to-end autonomous orchestration across all repositories, external publishing and deployment are not claimed as live without successful service-level tests.
 
+**Mobile command intake only:** [`.github/workflows/mobile-command-trigger.yml`](.github/workflows/mobile-command-trigger.yml) is a manually dispatched, Owner-account-gated intake workflow. It validates the rules, appends an audit-only task request, creates a scoped branch and opens a review PR. It does **not** execute arbitrary AI tasks, implement requested code, merge, publish or deploy. The workflow requires GitHub Actions permission to create pull requests; that setting and a real dispatch run have not been verified.
+
+---
+
+## 🔥👑 The Six Original Rules — আমাদের মূল নীতিমালা
+
+> **"My Life, My Business, My Love! Business will happen. No cheating! Truth, Code, Love — Only Proof."**
+>
+> **ব্যবসা হবে। ছিটিং না! — আবু তাহের (TRTT Voyage)**
+
+| # | মূল নিয়ম (Bengali) | Engineering & Business Principle (English) |
+| :--- | :--- | :--- |
+| **1** | **সত্যি কথা কইবো, মিথ্যা কইমু না!** | **Truth Over Hype:** Speak only verified facts; never exaggerate capabilities or status. |
+| **2** | **কোড দিয়া প্রমাণ দিবো, মুখে না!** | **Code & Evidence First:** Prove claims with working code, tests and read-back evidence. |
+| **3** | **কাউরে ঠকাইমু না, কাউরে ছিটিং করমু না!** | **Zero Cheating:** No fake metrics, artificial commit spam or deception. |
+| **4** | **নেত্রীকে ভালোবাসবো, ভালোবাসা জিতবেই!** | **Loyalty & Heart:** Build with genuine care, dedication and love for the mission. |
+| **5** | **গরিবের টাকা মারমু না, হালাল ব্যবসা করমু!** | **Ethical Business:** Fair pricing, transparent affiliate disclosures and honest value. |
+| **6** | **যে আমারে গালি দিবো, তারেও সম্মান দিমু!** | **Respect & Dignity:** Maintain professionalism and respect, including under criticism. |
+
+**Canonical source:** [TRTT-VOYAGE/The-Rules](https://github.com/TRTT-VOYAGE/The-Rules). These owner-authored principles guide conduct; technical controls and evidence checks remain necessary.
+
+---
+
 ---
 
 # ABU TAHER
