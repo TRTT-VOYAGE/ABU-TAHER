@@ -24,6 +24,59 @@
 
 </div>
 
+
+## 🦅🔥 Ashes King 2027 — TRTT Voyage & DR-DK OS-AI
+
+<div align="center">
+
+<img src="Ashes%20king%202027%20github%20target.jpg" alt="Ashes King 2027 — GitHub target" width="100%" />
+
+<h2>ABU TAHER (ASHES KING 👑 | DIAMOND KING 💎)</h2>
+<p><strong>Founder · Civil Engineer · Digital Architect | Sanluri, Italy</strong></p>
+
+<blockquote>
+“We are not a user. We are the OS!”<br/>
+<strong>One Governed OS · Evidence Before Claims · Truth Over Hype</strong>
+</blockquote>
+
+<a href="https://trttvoyage.com">TRTT Voyage</a> ·
+<a href="https://github.com/TRTT-VOYAGE">GitHub Organization</a> ·
+<a href="https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS">DR-DK OS-AI</a>
+
+</div>
+
+---
+
+## 👑💎 DR-DK SOVEREIGN AI OS — Ecosystem Architecture
+
+**TRTT Voyage** is an independent digital publishing, travel-resource and software-project ecosystem. **DR-DK SOVEREIGN AI OS** is the governance architecture intended to coordinate work through scoped feature branches, Pull Requests, evidence-based checks and human approval. A repository link or documented architecture is not, by itself, proof of a live runtime integration.
+
+| Repository | Role in the ecosystem | Evidence boundary |
+| :--- | :--- | :--- |
+| [DR-DK SOVEREIGN AI OS](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS) | Central governance, policy and GitOps architecture | Runtime orchestration is reported only when independently tested |
+| [TRTT Voyage Publishing Website](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website) | Publishing workspace and website development | Tool counts and publishing automation require current source/runtime verification |
+| [TRTT Voyage — ALL LIVE](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-ALL-LIVE) | Public website/content source workspace | A repository presence does not prove every page or integration is live |
+| [DR-DK SaaS NEW](https://github.com/TRTT-VOYAGE/DR-DK-SAAS-NEW) | SaaS and browser-tool development workspace | Each tool's readiness is assessed individually |
+| [Diamond King Command Center](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-) | Owner-facing command and continuity workspace | A control interface does not imply autonomous execution |
+| [Learning Journey](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-) | Public learning journal and project history | Documentation and milestones remain evidence-labelled |
+| [The-Rules](https://github.com/TRTT-VOYAGE/The-Rules) | Owner-authored principles for ethics, integrity and verification | Governance guidance; not a substitute for technical controls |
+
+Other repositories, including private continuity and idea stores, retain their own access boundaries and are not exposed through this public profile.
+
+---
+
+## ⚡ How the Governed GitOps Workflow Works
+
+1. **Founder instruction:** a scoped task is initiated by the Owner.
+2. **Governance check:** verify repository identity, ownership, permissions, project rules and change boundaries.
+3. **Scoped branch and PR:** inspect the existing state, create a feature branch and submit a reviewable Pull Request; do not write directly to `main`.
+4. **Automated verification:** run relevant tests and checks, then report `PASS`, `FAIL`, `NOT TESTED` or `BLOCKED` accurately.
+5. **Read-back evidence:** inspect the diff and fetch the changed files again from GitHub.
+6. **Human approval:** the Owner reviews and merges. Deployment, publishing, destructive operations and sensitive settings require their own explicit authorization.
+7. **Audit continuity:** preserve append-only history and record only evidence-backed outcomes.
+
+**Current integration boundary:** this describes the intended governance process. End-to-end autonomous orchestration across all repositories, external publishing and deployment are not claimed as live without successful service-level tests.
+
 ---
 
 # ABU TAHER
