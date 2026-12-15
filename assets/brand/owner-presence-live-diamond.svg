@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">TRTT Voyage — Diamond King live identity preview</title>
+  <desc id="desc">A glowing blue diamond at the heart of three slowly rotating orbital rings, with orbiting trigger nodes, on a royal navy background.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#11152D"/>
+      <stop offset="1" stop-color="#0B0E1C"/>
+    </linearGradient>
+    <linearGradient id="gem" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset=".34" stop-color="#67E8F9"/>
+      <stop offset=".72" stop-color="#2877D8"/>
+      <stop offset="1" stop-color="#7851A9"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#67E8F9" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#67E8F9" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="420" rx="28" fill="url(#bg)"/>
+  <path d="M0 335 C260 270 390 480 650 360 S980 250 1200 320" fill="none" stroke="#D6A542" stroke-opacity=".16" stroke-width="1"/>
+  <circle cx="850" cy="210" r="172" fill="url(#glow)"/>
+  <g fill="none" stroke-linecap="round" transform="translate(850 210)">
+    <ellipse rx="190" ry="78" stroke="#67E8F9" stroke-opacity=".72" stroke-width="2" transform="rotate(-24)">
+      <animateTransform attributeName="transform" type="rotate" from="-24" to="336" dur="42s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse rx="164" ry="112" stroke="#D6A542" stroke-opacity=".82" stroke-width="1.7" transform="rotate(58)">
+      <animateTransform attributeName="transform" type="rotate" from="58" to="-302" dur="54s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse rx="125" ry="156" stroke="#E98BAF" stroke-opacity=".62" stroke-width="1.5" transform="rotate(-66)">
+      <animateTransform attributeName="transform" type="rotate" from="-66" to="294" dur="66s" repeatCount="indefinite"/>
+    </ellipse>
+  </g>
+  <g transform="translate(850 210)">
+    <circle r="82" fill="#67E8F9" opacity=".28" filter="url(#softGlow)">
+      <animate attributeName="opacity" values=".18;.38;.18" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <path d="M0 -78 L57 -20 L0 82 L-57 -20 Z" fill="url(#gem)" stroke="#D9FBFF" stroke-width="2.4">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="28s" repeatCount="indefinite"/>
+    </path>
+    <path d="M0 -78 L0 82 M-57 -20 L57 -20 M-57 -20 L0 15 L57 -20" fill="none" stroke="#FFFFFF" stroke-opacity=".66" stroke-width="1.5"/>
+    <path d="M0 -78 L0 15 L-57 -20 Z" fill="#FFFFFF" opacity=".18"/>
+  </g>
+  <g fill="#67E8F9" stroke="#FFFFFF" stroke-opacity=".6" stroke-width="1">
+    <circle cx="676" cy="132" r="6"><animate attributeName="r" values="4;7;4" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="1030" cy="116" r="5"><animate attributeName="r" values="3;6;3" dur="3.6s" repeatCount="indefinite"/></circle>
+    <circle cx="1018" cy="307" r="7"><animate attributeName="r" values="5;8;5" dur="4.2s" repeatCount="indefinite"/></circle>
+    <circle cx="728" cy="322" r="5"><animate attributeName="r" values="3;6;3" dur="3.8s" repeatCount="indefinite"/></circle>
+  </g>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif">
+    <text x="72" y="106" fill="#D6A542" font-size="17" font-weight="700" letter-spacing="4">TRTT VOYAGE · FOUNDER IDENTITY</text>
+    <text x="68" y="177" fill="#FFFFFF" font-size="47" font-weight="800">DIAMOND KING</text>
+    <text x="72" y="219" fill="#67E8F9" font-size="20" font-weight="700">THE DIAMOND IS THE HEART.</text>
+    <text x="72" y="253" fill="#FFFFFF" fill-opacity=".82" font-size="17">A living emblem: light, motion, and evidence.</text>
+    <path d="M72 286 H470" stroke="#D6A542" stroke-opacity=".8" stroke-width="2"/>
+    <text x="72" y="326" fill="#FFFFFF" font-size="16" font-weight="700">HUMAN LEADS. AI ASSISTS. GITHUB PROVES.</text>
+    <text x="72" y="356" fill="#FFFFFF" fill-opacity=".64" font-size="14">WE ARE NOT A USER. WE ARE THE OS!</text>
+  </g>
+</svg>
