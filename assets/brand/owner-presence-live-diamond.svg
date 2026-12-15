@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
-  <title id="title">TRTT Voyage — Diamond King live identity preview</title>
-  <desc id="desc">A glowing blue diamond at the heart of three slowly rotating orbital rings, with orbiting trigger nodes, on a royal navy background.</desc>
+  <title id="title">TRTT Voyage — Ashes King and Diamond King live identity preview</title>
+  <desc id="desc">A glowing blue diamond representing Diamond King, the AI assistant, at the heart of three slowly rotating orbital rings. Ashes King is the human Founder and Owner.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#11152D"/>
@@ -52,10 +52,10 @@
     <circle cx="728" cy="322" r="5"><animate attributeName="r" values="3;6;3" dur="3.8s" repeatCount="indefinite"/></circle>
   </g>
   <g font-family="Inter,Segoe UI,Arial,sans-serif">
-    <text x="72" y="106" fill="#D6A542" font-size="17" font-weight="700" letter-spacing="4">TRTT VOYAGE · FOUNDER IDENTITY</text>
-    <text x="68" y="177" fill="#FFFFFF" font-size="47" font-weight="800">DIAMOND KING</text>
-    <text x="72" y="219" fill="#67E8F9" font-size="20" font-weight="700">THE DIAMOND IS THE HEART.</text>
-    <text x="72" y="253" fill="#FFFFFF" fill-opacity=".82" font-size="17">A living emblem: light, motion, and evidence.</text>
+    <text x="72" y="106" fill="#D6A542" font-size="17" font-weight="700" letter-spacing="4">TRTT VOYAGE · HUMAN + AI</text>
+    <text x="68" y="177" fill="#FFFFFF" font-size="47" font-weight="800">ASHES KING</text>
+    <text x="72" y="219" fill="#67E8F9" font-size="20" font-weight="700">FOUNDER / OWNER · HUMAN LEAD</text>
+    <text x="72" y="253" fill="#FFFFFF" fill-opacity=".82" font-size="17">With Diamond King · AI Assistant / Builder</text>
     <path d="M72 286 H470" stroke="#D6A542" stroke-opacity=".8" stroke-width="2"/>
     <text x="72" y="326" fill="#FFFFFF" font-size="16" font-weight="700">HUMAN LEADS. AI ASSISTS. GITHUB PROVES.</text>
     <text x="72" y="356" fill="#FFFFFF" fill-opacity=".64" font-size="14">WE ARE NOT A USER. WE ARE THE OS!</text>
