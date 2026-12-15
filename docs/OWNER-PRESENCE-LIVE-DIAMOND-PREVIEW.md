@@ -1,16 +1,16 @@
-# Owner Presence — Live Diamond Preview
+# Owner Presence — Ashes King × Diamond King
 
-> **Preview only.** This is a reviewable visual sample for the GitHub profile and future website pattern. It does not replace the existing Founder artwork, modify the profile README, or publish/deploy a website.
+> **Preview only.** This is a reviewable visual sample that keeps the human Owner identity distinct from the AI assistant identity. It does not replace the existing Founder artwork, modify the profile README, or publish/deploy a website.
 
 <div align="center">
 
-<img src="../assets/brand/owner-presence-live-diamond.svg" alt="Animated Diamond King emblem with a glowing blue central diamond and rotating orbital rings" width="100%" />
+<img src="../assets/brand/owner-presence-live-diamond.svg" alt="Animated Diamond King AI-assistant emblem beside Ashes King human Founder identity" width="100%" />
 
-### ABU TAHER · FOUNDER / OWNER · TRTT VOYAGE
+### ABU TAHER · ASHES KING · HUMAN FOUNDER / OWNER
 
-**RISE FROM ASHES · DIAMOND KING**
+**ASHES KING LEADS · DIAMOND KING ASSISTS**
 
-*The Diamond is the Heart. Falcon is the Face.*
+*Ashes King is the human Owner. Diamond King is the AI assistant and builder. The Diamond is not the Owner's identity.*
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
 
@@ -28,8 +28,8 @@
 
 ## What this sample demonstrates
 
-- A prominent but compact Owner identity area that does not overpower the project.
-- A glowing blue central diamond with three rotating orbital rings and subtle pulse effects.
+- A clear human-first identity: Ashes King is Founder/Owner; Diamond King is the AI assistant.
+- A glowing blue Diamond King assistant emblem with three rotating orbital rings and subtle pulse effects.
 - A static SVG fallback: the emblem remains visible when SVG animation is unsupported.
 - Clear, labelled contact destinations with accessible text alternatives.
 - Existing profile artwork and README content remain untouched.
@@ -46,4 +46,4 @@
 | Contact destinations opened and tested end-to-end | NOT TESTED |
 | Website integration or deployment | NOT IN SCOPE |
 
-**Owner decision:** review the visual sample in this Pull Request. Merge only if the appearance and links are acceptable. Any later README or website rollout must be a separately scoped, reviewed change.
+**Owner decision:** review the corrected identity and visual sample in this Pull Request. Merge only if the appearance and links are acceptable. Any later README or website rollout must be a separately scoped, reviewed change.
