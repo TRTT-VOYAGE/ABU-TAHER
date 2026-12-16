@@ -28,6 +28,25 @@
 
 </div>
 
+## ABU TAHER — SYSTEM BUILDER 👑
+
+<div align="center">
+
+<img src="assets/brand/system-builder-identity.svg" alt="Abu Taher — System Builder: Human Architect, System Owner, Vision Builder" width="100%" />
+
+**Human Architect · System Owner · Vision Builder**
+
+*I don't just build software. I design systems where software, people, automation, governance and evidence work together toward a shared mission.*
+
+**My Philosophy:** Human leads. AI executes within authorization. GitHub proves. Evidence matters more than claims.
+
+**Current Mission:** Building DR-DK SOVEREIGN AI OS and its connected ecosystem, with TRTT-CLIENTFLOW as a real-world product target.
+
+<sub> SYSTEM BUILDER IN PROGRESS · Vision and architecture are in development; working capabilities are described only when supported by evidence.</sub>
+
+</div>
+
+---
 
 ## 🦅🔥 Ashes King 2027 — TRTT Voyage & DR-DK OS-AI
 
