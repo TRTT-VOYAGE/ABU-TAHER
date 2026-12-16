@@ -90,6 +90,17 @@ Other repositories, including private continuity and idea stores, retain their o
 
 ## ⚡ How the Governed GitOps Workflow Works
 
+<div align="center">
+
+<a href="https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/blob/main/Flow.jpeg">
+  <img src="https://raw.githubusercontent.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/main/Flow.jpeg" alt="DR-DK SOVEREIGN AI OS — Governed Workflow Flowchart" width="100%" />
+</a>
+
+<sub>Source artwork: DR-DK SOVEREIGN AI OS · Flow.jpeg</sub>
+
+</div>
+
+
 1. **Founder instruction:** a scoped task is initiated by the Owner.
 2. **Governance check:** verify repository identity, ownership, permissions, project rules and change boundaries.
 3. **Scoped branch and PR:** inspect the existing state, create a feature branch and submit a reviewable Pull Request; do not write directly to `main`.
