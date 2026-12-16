@@ -487,3 +487,10 @@ Each image is the official visual asset used by that hub's own README. Select an
 | Registry / Discovery | [GitHub-SEO-Spider-Web-](https://github.com/TRTT-VOYAGE/GitHub-SEO-Spider-Web-) | Public repository catalogue, discovery and verified status links |
 
 These links provide portfolio navigation only. They do not, by themselves, prove a runtime integration, data flow, deployment or automated connection. This repository retains its own purpose, source history, licence, technical boundaries and maintenance status.
+
+
+## Repository System Map
+
+![ABU TAHER · SYSTEM BUILDER system map](assets/diagrams/owner-profile.svg)
+
+This repository-specific diagram summarizes intended responsibilities and governance boundaries. It is conceptual documentation only; it does not claim that external integrations, security controls, tests, or production deployment are live or verified.
