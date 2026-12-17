@@ -90,6 +90,17 @@ Other repositories, including private continuity and idea stores, retain their o
 
 ## ⚡ How the Governed GitOps Workflow Works
 
+<div align="center">
+
+<a href="https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/blob/main/Flow.jpeg">
+  <img src="https://raw.githubusercontent.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/main/Flow.jpeg" alt="DR-DK SOVEREIGN AI OS — Governed Workflow Flowchart" width="100%" />
+</a>
+
+<sub>Source artwork: DR-DK SOVEREIGN AI OS · Flow.jpeg</sub>
+
+</div>
+
+
 1. **Founder instruction:** a scoped task is initiated by the Owner.
 2. **Governance check:** verify repository identity, ownership, permissions, project rules and change boundaries.
 3. **Scoped branch and PR:** inspect the existing state, create a feature branch and submit a reviewable Pull Request; do not write directly to `main`.
@@ -476,3 +487,10 @@ Each image is the official visual asset used by that hub's own README. Select an
 | Registry / Discovery | [GitHub-SEO-Spider-Web-](https://github.com/TRTT-VOYAGE/GitHub-SEO-Spider-Web-) | Public repository catalogue, discovery and verified status links |
 
 These links provide portfolio navigation only. They do not, by themselves, prove a runtime integration, data flow, deployment or automated connection. This repository retains its own purpose, source history, licence, technical boundaries and maintenance status.
+
+
+## Repository System Map
+
+![ABU TAHER · SYSTEM BUILDER system map](assets/diagrams/owner-profile.svg)
+
+This repository-specific diagram summarizes intended responsibilities and governance boundaries. It is conceptual documentation only; it does not claim that external integrations, security controls, tests, or production deployment are live or verified.
