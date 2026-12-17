@@ -1,5 +1,9 @@
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/TRTT-VOYAGE/ABU-TAHER/main/Human-Governed%2C%20AI-Executed%2C%20GitHub-Verified!.jpeg" alt="Human-Governed, AI-Executed, GitHub-Verified" width="100%" />
+
+<img src="https://raw.githubusercontent.com/TRTT-VOYAGE/ABU-TAHER/main/Progressive%20Autonomous%20GitOps%20Scaling%20%E2%80%94%20Human-Governed%2C%20AI-Executed%2C%20GitHub-Verifi.jpeg" alt="Progressive Autonomous GitOps Scaling — Human-Governed, AI-Executed, GitHub-Verified" width="100%" />
+
 <img src="assets/brand/abu-taher-founder-profile.svg" alt="Abu Taher founder profile original SVG" width="100%" />
 
 <h1>🦅🔥 TRTT VOYAGE 🔥🦅</h1>
@@ -24,6 +28,25 @@
 
 </div>
 
+## ABU TAHER — SYSTEM BUILDER 👑
+
+<div align="center">
+
+<img src="assets/brand/system-builder-identity.svg" alt="Abu Taher — System Builder: Human Architect, System Owner, Vision Builder" width="100%" />
+
+**Human Architect · System Owner · Vision Builder**
+
+*I don't just build software. I design systems where software, people, automation, governance and evidence work together toward a shared mission.*
+
+**My Philosophy:** Human leads. AI executes within authorization. GitHub proves. Evidence matters more than claims.
+
+**Current Mission:** Building DR-DK SOVEREIGN AI OS and its connected ecosystem, with TRTT-CLIENTFLOW as a real-world product target.
+
+<sub> SYSTEM BUILDER IN PROGRESS · Vision and architecture are in development; working capabilities are described only when supported by evidence.</sub>
+
+</div>
+
+---
 
 ## 🦅🔥 Ashes King 2027 — TRTT Voyage & DR-DK OS-AI
 
@@ -66,6 +89,17 @@ Other repositories, including private continuity and idea stores, retain their o
 ---
 
 ## ⚡ How the Governed GitOps Workflow Works
+
+<div align="center">
+
+<a href="https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/blob/main/Flow.jpeg">
+  <img src="https://raw.githubusercontent.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/main/Flow.jpeg" alt="DR-DK SOVEREIGN AI OS — Governed Workflow Flowchart" width="100%" />
+</a>
+
+<sub>Source artwork: DR-DK SOVEREIGN AI OS · Flow.jpeg</sub>
+
+</div>
+
 
 1. **Founder instruction:** a scoped task is initiated by the Owner.
 2. **Governance check:** verify repository identity, ownership, permissions, project rules and change boundaries.
@@ -453,3 +487,21 @@ Each image is the official visual asset used by that hub's own README. Select an
 | Registry / Discovery | [GitHub-SEO-Spider-Web-](https://github.com/TRTT-VOYAGE/GitHub-SEO-Spider-Web-) | Public repository catalogue, discovery and verified status links |
 
 These links provide portfolio navigation only. They do not, by themselves, prove a runtime integration, data flow, deployment or automated connection. This repository retains its own purpose, source history, licence, technical boundaries and maintenance status.
+
+
+---
+
+## Public Spider Web Connection
+
+This repository is listed in the [TRTT Voyage public Spider Web directory](https://trtt-voyage.github.io/TRTT-Voyage-Publishing-Website/spider-web.html) as a ABU TAHER public profile and portfolio.
+
+- **Relationship:** Public portfolio discovery and navigation only.
+- **Technical dependency:** false.
+- **Canonical public registry:** [public-spider-web-graph.json](https://github.com/TRTT-VOYAGE/TheRules/blob/main/registry/public-spider-web-graph.json).
+
+This directory link does not assert a runtime, API, package, shared-data, deployment, or automated workflow integration. Implementation, external validation, production readiness, indexing, and search ranking are not established by this listing. This repository retains its own source history, purpose, licence, and technical boundaries.
+## Repository System Map
+
+![ABU TAHER · SYSTEM BUILDER system map](assets/diagrams/owner-profile.svg)
+
+This repository-specific diagram summarizes intended responsibilities and governance boundaries. It is conceptual documentation only; it does not claim that external integrations, security controls, tests, or production deployment are live or verified.
