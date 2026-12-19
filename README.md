@@ -28,6 +28,18 @@
 
 </div>
 
+## Quick Navigation
+
+| Resource | Purpose |
+|---|---|
+| [CV](CV.md) | Professional profile and experience |
+| [Repository metadata](REPOSITORY-METADATA.md) | Repository identity and project context |
+| [Contributing](CONTRIBUTING.md) | Contribution workflow and quality checklist |
+| [Support](SUPPORT.md) | Where to ask for help |
+| [Security policy](SECURITY.md) | Responsible security-reporting route |
+
+---
+
 ## ABU TAHER — SYSTEM BUILDER 👑
 
 <div align="center">
