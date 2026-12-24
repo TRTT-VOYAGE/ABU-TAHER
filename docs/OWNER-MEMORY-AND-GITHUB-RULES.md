@@ -85,3 +85,13 @@ PR evidence should include repository, branch, commit SHA, changed files, checks
 ## 10. Memory completeness boundary
 
 This snapshot consolidates currently available, repository-relevant project memory. It does not claim every historical chat, private record or external account has been imported. The canonical archive and source repository remain authoritative; update this file additively when new Owner-approved decisions are made.
+
+## 11. Owner portfolio delegation — active policy
+
+Canonical source: [TheRules — Owner Portfolio Delegation](https://github.com/TRTT-VOYAGE/TheRules/blob/main/docs/governance/OWNER-PORTFOLIO-DELEGATION-2026-12-23.md).
+
+- The Owner has delegated the routine PR lifecycle to DIAMOND KING: inspect, branch, implement, test, read back, validate the exact PR head, repair in-scope failures and merge only when every applicable repository and GitHub gate passes.
+- No separate internal Owner review or approval is required for each routine PR in the delegated scope. This substantive engineering review is not a formal GitHub approval and must never be represented as one.
+- GitHub-enforced human reviews, required checks, branch protections, rulesets, permissions and security controls remain mandatory. Never self-approve, bypass or weaken them.
+- This delegation does not authorize direct default-branch writes, branch deletion, force-push, history rewriting, changes to protections or permissions, releases, deployments, live publication, DNS/domain changes, paid commitments or destructive data operations.
+- Every PR remains one repository and one coherent task, with evidence-backed status and post-merge read-back. A merge is not a deployment or proof of live runtime behavior.
