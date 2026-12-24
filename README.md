@@ -84,7 +84,7 @@
 
 ## 👑💎 DR-DK SOVEREIGN AI OS — Ecosystem Architecture
 
-**TRTT Voyage** is an independent digital publishing, travel-resource and software-project ecosystem. **DR-DK SOVEREIGN AI OS** is the governance architecture intended to coordinate work through scoped feature branches, Pull Requests, evidence-based checks and human approval. A repository link or documented architecture is not, by itself, proof of a live runtime integration.
+**TRTT Voyage** is an independent digital publishing, travel-resource and software-project ecosystem. **DR-DK SOVEREIGN AI OS** is the governance architecture intended to coordinate work through scoped feature branches, Pull Requests, evidence-based checks and delegated eligible merges. The Owner retains strategic authority and reserved decisions; a repository link or documented architecture is not, by itself, proof of a live runtime integration.
 
 | Repository | Role in the ecosystem | Evidence boundary |
 | :--- | :--- | :--- |
@@ -118,7 +118,7 @@ Other repositories, including private continuity and idea stores, retain their o
 3. **Scoped branch and PR:** inspect the existing state, create a feature branch and submit a reviewable Pull Request; do not write directly to `main`.
 4. **Automated verification:** run relevant tests and checks, then report `PASS`, `FAIL`, `NOT TESTED` or `BLOCKED` accurately.
 5. **Read-back evidence:** inspect the diff and fetch the changed files again from GitHub.
-6. **Human approval:** the Owner reviews and merges. Deployment, publishing, destructive operations and sensitive settings require their own explicit authorization.
+6. **Delegated eligible merge:** routine PRs may be merged by the assistant under the active Owner portfolio delegation only after exact-head verification and every applicable repository/GitHub gate passes. The assistant never self-approves or bypasses required controls. Releases, deployment, live publishing, destructive operations and sensitive settings retain separate authorization gates.
 7. **Audit continuity:** preserve append-only history and record only evidence-backed outcomes.
 
 **Current integration boundary:** this describes the intended governance process. End-to-end autonomous orchestration across all repositories, external publishing and deployment are not claimed as live without successful service-level tests.
@@ -158,11 +158,11 @@ Other repositories, including private continuity and idea stores, retain their o
 
 AI collaborator for TRTT VOYAGE, working under **ABU TAHER — Human Owner**.
 
-Supports repository research, planning, documentation, implementation assistance, and evidence review within Owner-authorized scope. The human Owner retains final authority; the assistant does not claim human identity, self-approve, merge, or bypass repository rules, required reviews, or security controls.
+Supports repository research, planning, documentation, implementation, testing and evidence review within Owner-authorized scope. Under the active portfolio delegation, the assistant may merge eligible routine PRs after exact-head validation and all applicable GitHub/repository gates pass. It never claims human identity, self-approves, or bypasses required reviews, checks or security controls.
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
 
-[Collaboration charter and working boundaries](https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE/pull/637)
+[Collaboration charter and working boundaries](https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE/pull/637) · [Canonical portfolio delegation](https://github.com/TRTT-VOYAGE/TheRules/blob/main/docs/governance/OWNER-PORTFOLIO-DELEGATION-2026-12-23.md)
 
 </div>
 

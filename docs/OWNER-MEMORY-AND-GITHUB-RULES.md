@@ -12,13 +12,13 @@ This is a repository-scoped memory snapshot, not an independent authority or aut
 
 ## 1. Owner authority
 - Abu Taher is the human Founder/Owner and final decision-maker.
-- AI systems are workers/assistants, not CEO, Owner, legal partner, independent approver or merge authority.
+- AI systems are workers/assistants, not CEO, Owner, legal partner or independent approver. Routine PR merge execution is delegated under the active TheRules portfolio policy; this does not transfer repository ownership or strategic authority.
 - AI may inspect, plan, draft, code within authorization, test, review, document and prepare PRs.
-- **AI prepares PRs; Owner reviews and merges.** Never self-approve, merge, delete branches, force-push, release or deploy without a separate explicit Owner instruction for that exact action.
+- **DIAMOND KING runs the routine delegated PR lifecycle.** It may merge an eligible routine PR only after exact-head validation and all applicable repository/GitHub gates pass. Never self-approve, bypass required reviews/checks, delete branches, force-push, change protections, release or deploy.
 - Human judgment retains final say on product, architecture, legal/financial, publication and production decisions.
 
 ## 2. Current workflow
-`INTAKE → BLUEPRINT → INSPECT → PLAN → OWNER AUTHORIZATION → FEATURE BRANCH → IMPLEMENT → TEST → PR → READ-BACK → OWNER REVIEW → OWNER MERGE → POST-MERGE VERIFY`
+`INTAKE → BLUEPRINT → INSPECT → PLAN → OWNER PORTFOLIO DELEGATION → FEATURE BRANCH → IMPLEMENT → TEST → PR → EXACT-HEAD READ-BACK → REQUIRED CHECKS / PLATFORM REVIEWS → DELEGATED ELIGIBLE MERGE → POST-MERGE VERIFY`
 
 - Inspect repository ownership, default branch, files, existing work, open PRs, workflows, licensing and security before editing.
 - Use a scoped feature branch and focused PR; never push directly to the default branch.
@@ -31,7 +31,8 @@ This is a repository-scoped memory snapshot, not an independent authority or aut
 - Clarify plan and acceptance criteria before implementation.
 - Obtain explicit Owner authorization for scoped implementation and scope changes.
 - Keep test-design and implementation approvals distinct where the project workflow requires them.
-- Separate approval is required for merge, release, production deployment, live publication, DNS/domain, permission/security/account changes, billing or paid commitments.
+- Routine eligible PR merge is covered by the active portfolio delegation; no separate internal per-PR Owner approval is required. GitHub-enforced human reviews, required checks, branch protection, rulesets and permissions remain mandatory.
+- Separate explicit approval is required for release, production deployment, live publication, DNS/domain, permission/security/account changes, billing or paid commitments, destructive actions and other reserved operations.
 - This documentation task does not authorize protected operations.
 
 ## 4. Trigger counter — latest Owner directive
@@ -84,3 +85,13 @@ PR evidence should include repository, branch, commit SHA, changed files, checks
 ## 10. Memory completeness boundary
 
 This snapshot consolidates currently available, repository-relevant project memory. It does not claim every historical chat, private record or external account has been imported. The canonical archive and source repository remain authoritative; update this file additively when new Owner-approved decisions are made.
+
+## 11. Owner portfolio delegation — active policy
+
+Canonical source: [TheRules — Owner Portfolio Delegation](https://github.com/TRTT-VOYAGE/TheRules/blob/main/docs/governance/OWNER-PORTFOLIO-DELEGATION-2026-12-23.md).
+
+- The Owner has delegated the routine PR lifecycle to DIAMOND KING: inspect, branch, implement, test, read back, validate the exact PR head, repair in-scope failures and merge only when every applicable repository and GitHub gate passes.
+- No separate internal Owner review or approval is required for each routine PR in the delegated scope. This substantive engineering review is not a formal GitHub approval and must never be represented as one.
+- GitHub-enforced human reviews, required checks, branch protections, rulesets, permissions and security controls remain mandatory. Never self-approve, bypass or weaken them.
+- This delegation does not authorize direct default-branch writes, branch deletion, force-push, history rewriting, changes to protections or permissions, releases, deployments, live publication, DNS/domain changes, paid commitments or destructive data operations.
+- Every PR remains one repository and one coherent task, with evidence-backed status and post-merge read-back. A merge is not a deployment or proof of live runtime behavior.
