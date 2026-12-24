@@ -162,7 +162,7 @@ Supports repository research, planning, documentation, implementation, testing a
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
 
-[Collaboration charter and working boundaries](https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE/pull/637)
+[Collaboration charter and working boundaries](https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE/pull/637) · [Canonical portfolio delegation](https://github.com/TRTT-VOYAGE/TheRules/blob/main/docs/governance/OWNER-PORTFOLIO-DELEGATION-2026-12-23.md)
 
 </div>
 
