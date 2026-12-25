@@ -1,4 +1,8 @@
 <div align="center">
+  <img src="https://raw.githubusercontent.com/TRTT-VOYAGE/ABU-TAHER/main/lool_boss_trttvoyage_github.jpeg" alt="TRTT VOYAGE — Loop Boss" width="100%" />
+</div>
+
+<div align="center">
 🔥🦅👑💎🤖🦅🔥 ABU TAHER, LOOP BOSS, Founder of TRTT VOYAGE. Human Developer from Bangladesh, living in Sanluri, Sardinia, Italy, with my friend Diamond King the robot. 🕸️♻️ Building a spider-web bazaar: my own products + others' open source, repaired, respected, and live together. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.
 <img src="https://raw.githubusercontent.com/TRTT-VOYAGE/ABU-TAHER/main/Human-Governed%2C%20AI-Executed%2C%20GitHub-Verified!.jpeg" alt="Human-Governed, AI-Executed, GitHub-Verified" width="100%" />
 
