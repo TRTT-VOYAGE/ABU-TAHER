@@ -1,5 +1,5 @@
 <div align="center">
-
+ABU TAHER 👑💎🤖 Human Developer from Bangladesh, living in Italy, with my friend Diamond King the robot. LOOP BOSS 🕸️♻️ Building a spider-web bazaar, my own products + others' open source, repaired, respected and live together. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.
 <img src="https://raw.githubusercontent.com/TRTT-VOYAGE/ABU-TAHER/main/Human-Governed%2C%20AI-Executed%2C%20GitHub-Verified!.jpeg" alt="Human-Governed, AI-Executed, GitHub-Verified" width="100%" />
 
 <img src="https://raw.githubusercontent.com/TRTT-VOYAGE/ABU-TAHER/main/Progressive%20Autonomous%20GitOps%20Scaling%20%E2%80%94%20Human-Governed%2C%20AI-Executed%2C%20GitHub-Verifi.jpeg" alt="Progressive Autonomous GitOps Scaling — Human-Governed, AI-Executed, GitHub-Verified" width="100%" />
