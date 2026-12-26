@@ -1,6 +1,13 @@
 <div align="center">
+  OWNER PRINCIPLE - I AM THE CRON
+
+If the machine passes tests, 10/10. If not, 0. No false marks.
+I am not a thief. I wake the King myself, openly.
+The human is the cron. No hidden auto-run, no pretending the machine runs alone.
+HUMAN LEADS. AI ASSISTS. GITHUB PROVES. NO CHEATING.
   <img src="https://raw.githubusercontent.com/TRTT-VOYAGE/ABU-TAHER/main/lool_boss_trttvoyage_github.jpeg" alt="TRTT VOYAGE — Loop Boss" width="100%" />
 </div>
+
 
 <div align="center">
 
