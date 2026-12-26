@@ -4,6 +4,41 @@
 </div>
 
 
+
+# ♾️👑 DIAMOND KING — OWNER LAW
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES. NO CHEATING.**
+
+- **Human is the Cron:** the Owner explicitly starts every run.
+- **Draft PRs only.**
+- **No live merge without Owner order.**
+- **Owner-only merge.**
+- **Every test needs GitHub evidence.**
+- **All required tests PASS = 10/10; otherwise 0.**
+- **No hidden auto-run. No false claims.**
+
+**One breaks, another supports. Nobody leaves anybody.**
+
+## ♾️ TRTT VOYAGE — GOVERNANCE & OPERATIONS DIRECTORY
+
+♾️👑🔓🤖🔁²¹ ➡️ 2 ➡️ 4 ➡️ 8 ➡️ 16 ➡️ 32 💎🔐
+
+| Repository | Role |
+|---|---|
+| [ABU TAHER](https://github.com/TRTT-VOYAGE/ABU-TAHER) | Human Owner profile and public portfolio |
+| [TheRules](https://github.com/TRTT-VOYAGE/TheRules) | Canonical governance, rules and evidence standards |
+| [LOOP BOSS CORE](https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE) | Central operations, orchestration and Owner Law |
+| [LOOP BOSS CRM](https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-CRM) | CRM operations and handoff |
+| [LOOP BOSS DISCOVERY](https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-DISCOVERY) | Repository discovery and Spider Web inventory |
+| [OPEN SOURCE CONTINUATION](https://github.com/TRTT-VOYAGE/TRTT-OPEN-SOURCE-CONTINUATION) | Respectful, evidence-led open-source continuation |
+
+**Canonical authority:** [TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE](https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE) · **Owner: Abu Taher**
+
+*The sequence is a growth direction, not a promise of automatic execution or a quota for empty PRs. Every PR must represent a useful, scoped, reviewable change. All work remains Draft until the Owner decides otherwise.*
+
+---
+
+
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/TRTT-VOYAGE/ABU-TAHER/main/trtt-loop-boss-seal.jpeg" alt="TRTT Loop Boss Seal — Diamond King" width="100%" />
@@ -206,7 +241,7 @@ Other repositories, including private continuity and idea stores, retain their o
 3. **Scoped branch and PR:** inspect the existing state, create a feature branch and submit a reviewable Pull Request; do not write directly to `main`.
 4. **Automated verification:** run relevant tests and checks, then report `PASS`, `FAIL`, `NOT TESTED` or `BLOCKED` accurately.
 5. **Read-back evidence:** inspect the diff and fetch the changed files again from GitHub.
-6. **Delegated eligible merge:** routine PRs may be merged by the assistant under the active Owner portfolio delegation only after exact-head verification and every applicable repository/GitHub gate passes. The assistant never self-approves or bypasses required controls. Releases, deployment, live publishing, destructive operations and sensitive settings retain separate authorization gates.
+6. **Owner-only merge:** the assistant does not merge. Only the human Owner may merge, after exact-head verification and every applicable repository/GitHub gate passes. No deployment, live publishing, destructive operation or sensitive-setting change occurs without its separate explicit authorization.
 7. **Audit continuity:** preserve append-only history and record only evidence-backed outcomes.
 
 **Current integration boundary:** this describes the intended governance process. End-to-end autonomous orchestration across all repositories, external publishing and deployment are not claimed as live without successful service-level tests.
@@ -246,7 +281,7 @@ Other repositories, including private continuity and idea stores, retain their o
 
 AI collaborator for TRTT VOYAGE, working under **ABU TAHER — Human Owner**.
 
-Supports repository research, planning, documentation, implementation, testing and evidence review within Owner-authorized scope. Under the active portfolio delegation, the assistant may merge eligible routine PRs after exact-head validation and all applicable GitHub/repository gates pass. It never claims human identity, self-approves, or bypasses required reviews, checks or security controls.
+Supports repository research, planning, documentation, implementation, testing and evidence review within Owner-authorized scope. The assistant does not merge. Only the human Owner may merge, after exact-head validation and all applicable GitHub/repository gates pass. It never claims human identity, self-approves, or bypasses required reviews, checks or security controls.
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
 
