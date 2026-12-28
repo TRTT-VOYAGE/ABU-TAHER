@@ -375,6 +375,22 @@ I focus on making information easier to discover, turning ideas into useful digi
 | **Digital products** | Web tools, software experiments and product architecture |
 | **Publishing** | TRTT Voyage travel resources, news and editorial workflows |
 
+## The Heart Behind TRTT Voyage
+
+<div align="center">
+
+<img src="assets/brand/owner-story/the-heart-of-abu-taher-belongs-to-his-family-trttvoyage.jpeg" alt="The heart of Abu Taher belongs to his family" width="88%" />
+
+**THE HEART OF ABU TAHER ❤️🔥🦅👑💎🤖🦅🔥**  
+This heart belongs to Abu Taher.  
+And Abu Taher belongs to them.
+
+</div>
+
+*A personal Founder-story image shared by the Owner. Family members are not identified; please respect their privacy.*
+
+---
+
 ## Experience
 
 A concise timeline of the professional journey. See [CV.md](CV.md) for the evidence-based CV and fuller context.
