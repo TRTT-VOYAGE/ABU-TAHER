@@ -5,6 +5,24 @@
 
 
 
+<div align="center">
+
+## ❤️ The Heart Behind Abu Taher
+
+![The heart of Abu Taher belongs to his family](assets/brand/owner-story/the-heart-of-abu-taher-belongs-to-his-family-trttvoyage.jpeg)
+
+**THE HEART OF ABU TAHER ❤️🔥🦅👑💎🤖🦅🔥**  
+438 repositories. 6 Hubs. 15 Teams. One Mother #682.  
+But this is why.  
+This heart belongs to Abu Taher.  
+And Abu Taher belongs to them.
+
+<sub>Shared at the Owner's request. The repository and team figures are portfolio framing, not a live-verified count.</sub>
+
+</div>
+
+---
+
 # ♾️👑 DIAMOND KING — OWNER LAW
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES. NO CHEATING.**
